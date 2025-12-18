@@ -1,0 +1,570 @@
+{
+  "image_path": "source_images/IMG20251202101734.jpg",
+  "exif_metadata": {
+    "ImageWidth": 4096.0,
+    "ImageLength": 3072.0,
+    "GPSInfo": "{1: 'N', 2: (32.0, 42.0, 18.91), 3: 'W', 4: (117.0, 9.0, 37.73), 5: b'\\x01', 6: 17.1, 7: (18.0, 17.0, 27.0), 27: b'ASCII\\x00\\x00\\x00CELLID\\x00', 29: '2025:12:02'}",
+    "ResolutionUnit": 2.0,
+    "ExifOffset": 214.0,
+    "Make": "OnePlus",
+    "Model": "OnePlus 13",
+    "Orientation": 1.0,
+    "DateTime": "2025:12:02 10:17:34",
+    "YCbCrPositioning": 1.0,
+    "XResolution": 72.0,
+    "YResolution": 72.0,
+    "ExifVersion": "0220",
+    "InteropIndex": "R98",
+    "2": "1.0",
+    "DateTimeOriginal": "2025:12:02 10:17:34",
+    "DateTimeDigitized": "2025:12:02 10:17:34",
+    "ComponentsConfiguration": "\u0001\u0002\u0003\u0000",
+    "ShutterSpeedValue": 5.907,
+    "ApertureValue": 2.75,
+    "BrightnessValue": 4.22,
+    "ExposureBiasValue": 0.0,
+    "MaxApertureValue": 2.75,
+    "MeteringMode": 2.0,
+    "LightSource": 21.0,
+    "Flash": 16.0,
+    "FocalLength": 13.85,
+    "UserComment": "ASCII\u0000\u0000\u0000oplus_11534336",
+    "SubsecTime": "634",
+    "OffsetTimeOriginal": "-08:00",
+    "SubsecTimeOriginal": "634",
+    "SubsecTimeDigitized": "634",
+    "ExifImageWidth": 4096.0,
+    "ExifImageHeight": 3072.0,
+    "SensingMethod": 1.0,
+    "ExposureTime": 0.016666666666666666,
+    "ExifInteroperabilityOffset": 1176.0,
+    "FNumber": 2.6,
+    "SceneType": "\u0001",
+    "ExposureProgram": 2.0,
+    "ISOSpeedRatings": 400.0,
+    "ExposureMode": 0.0,
+    "FlashPixVersion": "0100",
+    "WhiteBalance": 0.0,
+    "LensModel": "OnePlus 13 back camera 73mm f/2.6",
+    "DigitalZoomRatio": 2.9291,
+    "FocalLengthIn35mmFilm": 214.0,
+    "SceneCaptureType": 0.0,
+    "ColorSpace": 1.0,
+    "MakerNote": "{\"Pi\":\"0\",\"tmc\":\"0\",\"cvtm\":\"-1\",\"nightFlag\":\"0\",\"nightMode\": \"-1\",\"asdOut\": [\"0\"],\"apsAsdOut\": [\"4\"],\"clsOut\": [\"4\", \"26\"],\"iso\": \"1275\",\"exp\": \"0\",\"fType\":\"65\",\"bkMode\":\"25\",\"aideblur\":\"0\",\"aisState\":\"0\",\"isAISD\": \"0\",\"hdrFusion\": \"0\",\"algo\": [\"65,72,62,16,19\"],\"filter\": \":-1\",\"rtbMsg\": \"-1\",\"hdrStat\":\"-1\",\"lightUp\":\"0\"}"
+  },
+  "ocr": {
+    "text": "GorrecHir] sirnple averarjirg}, Fisher merging, ard RegMean\n'toplo overatylmy\nmnetged\n(') (2\n[04\nKshor morehy;\nTiet 6d\n2\n(2\n17,04\nM\nRocmobn;\nMntvs|\nN,2} %\n7(2 24)0,\nNi\n10\nMVv me\nVaala\nVu' Pttuit| G14a0*100\nTom a0\nMc; providos further exploration ol dllferent wbysol up weighting and down welghting\nporamotors",
+    "regions": [
+      {
+        "bbox": [
+          [
+            1189,
+            821
+          ],
+          [
+            3136,
+            821
+          ],
+          [
+            3136,
+            970
+          ],
+          [
+            1189,
+            970
+          ]
+        ],
+        "text": "GorrecHir] sirnple averarjirg}, Fisher merging, ard RegMean",
+        "confidence": 0.17048827484686946
+      },
+      {
+        "bbox": [
+          [
+            1833,
+            1078
+          ],
+          [
+            2512,
+            1078
+          ],
+          [
+            2512,
+            1433
+          ],
+          [
+            1833,
+            1433
+          ]
+        ],
+        "text": "(') (2",
+        "confidence": 0.2756367819904515
+      },
+      {
+        "bbox": [
+          [
+            888,
+            1178
+          ],
+          [
+            1451,
+            1178
+          ],
+          [
+            1451,
+            1281
+          ],
+          [
+            888,
+            1281
+          ]
+        ],
+        "text": "'toplo overatylmy",
+        "confidence": 0.1359881091473332
+      },
+      {
+        "bbox": [
+          [
+            2481,
+            1208
+          ],
+          [
+            2612,
+            1208
+          ],
+          [
+            2612,
+            1310
+          ],
+          [
+            2481,
+            1310
+          ]
+        ],
+        "text": "[04",
+        "confidence": 0.39263949802873527
+      },
+      {
+        "bbox": [
+          [
+            1500,
+            1225
+          ],
+          [
+            1732,
+            1225
+          ],
+          [
+            1732,
+            1321
+          ],
+          [
+            1500,
+            1321
+          ]
+        ],
+        "text": "mnetged",
+        "confidence": 0.19672428814792098
+      },
+      {
+        "bbox": [
+          [
+            1918,
+            1432
+          ],
+          [
+            2052,
+            1432
+          ],
+          [
+            2052,
+            1739
+          ],
+          [
+            1918,
+            1739
+          ]
+        ],
+        "text": "2",
+        "confidence": 0.755558050728272
+      },
+      {
+        "bbox": [
+          [
+            2325,
+            1435
+          ],
+          [
+            2538,
+            1435
+          ],
+          [
+            2538,
+            1729
+          ],
+          [
+            2325,
+            1729
+          ]
+        ],
+        "text": "(2",
+        "confidence": 0.9739855429218477
+      },
+      {
+        "bbox": [
+          [
+            2526,
+            1518
+          ],
+          [
+            2705,
+            1518
+          ],
+          [
+            2705,
+            1652
+          ],
+          [
+            2526,
+            1652
+          ]
+        ],
+        "text": "17,04",
+        "confidence": 0.3418092157354522
+      },
+      {
+        "bbox": [
+          [
+            961,
+            1537
+          ],
+          [
+            1453,
+            1537
+          ],
+          [
+            1453,
+            1629
+          ],
+          [
+            961,
+            1629
+          ]
+        ],
+        "text": "Kshor morehy;",
+        "confidence": 0.078982917971407
+      },
+      {
+        "bbox": [
+          [
+            1504,
+            1569
+          ],
+          [
+            1737,
+            1569
+          ],
+          [
+            1737,
+            1660
+          ],
+          [
+            1504,
+            1660
+          ]
+        ],
+        "text": "Tiet 6d",
+        "confidence": 0.059840709570764226
+      },
+      {
+        "bbox": [
+          [
+            1948,
+            1785
+          ],
+          [
+            2039,
+            1785
+          ],
+          [
+            2039,
+            1879
+          ],
+          [
+            1948,
+            1879
+          ]
+        ],
+        "text": "M",
+        "confidence": 0.9876270359974662
+      },
+      {
+        "bbox": [
+          [
+            2066,
+            1807
+          ],
+          [
+            2449,
+            1807
+          ],
+          [
+            2449,
+            2062
+          ],
+          [
+            2066,
+            2062
+          ]
+        ],
+        "text": "N,2} %",
+        "confidence": 0.31853608927398186
+      },
+      {
+        "bbox": [
+          [
+            2817,
+            1825
+          ],
+          [
+            3287,
+            1825
+          ],
+          [
+            3287,
+            2011
+          ],
+          [
+            2817,
+            2011
+          ]
+        ],
+        "text": "7(2 24)0,",
+        "confidence": 0.11167733822685043
+      },
+      {
+        "bbox": [
+          [
+            1135,
+            1877
+          ],
+          [
+            1456,
+            1877
+          ],
+          [
+            1456,
+            1965
+          ],
+          [
+            1135,
+            1965
+          ]
+        ],
+        "text": "Rocmobn;",
+        "confidence": 0.16356881555795422
+      },
+      {
+        "bbox": [
+          [
+            1511,
+            1911
+          ],
+          [
+            1740,
+            1911
+          ],
+          [
+            1740,
+            2003
+          ],
+          [
+            1511,
+            2003
+          ]
+        ],
+        "text": "Mntvs|",
+        "confidence": 0.045341114634519834
+      },
+      {
+        "bbox": [
+          [
+            2813,
+            1939
+          ],
+          [
+            2933,
+            1939
+          ],
+          [
+            2933,
+            2050
+          ],
+          [
+            2813,
+            2050
+          ]
+        ],
+        "text": "Ni",
+        "confidence": 0.38585268944956713
+      },
+      {
+        "bbox": [
+          [
+            1972,
+            2318
+          ],
+          [
+            2126,
+            2318
+          ],
+          [
+            2126,
+            2369
+          ],
+          [
+            1972,
+            2369
+          ]
+        ],
+        "text": "Vaala",
+        "confidence": 0.165231991213456
+      },
+      {
+        "bbox": [
+          [
+            1545,
+            2319
+          ],
+          [
+            1893,
+            2319
+          ],
+          [
+            1893,
+            2379
+          ],
+          [
+            1545,
+            2379
+          ]
+        ],
+        "text": "MVv me",
+        "confidence": 0.027992326882327986
+      },
+      {
+        "bbox": [
+          [
+            2172,
+            2319
+          ],
+          [
+            2692,
+            2319
+          ],
+          [
+            2692,
+            2376
+          ],
+          [
+            2172,
+            2376
+          ]
+        ],
+        "text": "Vu' Pttuit| G14a0*100",
+        "confidence": 7.72807540309863e-05
+      },
+      {
+        "bbox": [
+          [
+            2770,
+            2319
+          ],
+          [
+            2959,
+            2319
+          ],
+          [
+            2959,
+            2373
+          ],
+          [
+            2770,
+            2373
+          ]
+        ],
+        "text": "Tom a0",
+        "confidence": 0.25014416099346115
+      },
+      {
+        "bbox": [
+          [
+            1443,
+            2329
+          ],
+          [
+            1532,
+            2329
+          ],
+          [
+            1532,
+            2367
+          ],
+          [
+            1443,
+            2367
+          ]
+        ],
+        "text": "10",
+        "confidence": 0.1631001476945943
+      },
+      {
+        "bbox": [
+          [
+            685,
+            2445
+          ],
+          [
+            3087,
+            2445
+          ],
+          [
+            3087,
+            2557
+          ],
+          [
+            685,
+            2557
+          ]
+        ],
+        "text": "Mc; providos further exploration ol dllferent wbysol up weighting and down welghting",
+        "confidence": 0.2765760937646987
+      },
+      {
+        "bbox": [
+          [
+            684,
+            2550
+          ],
+          [
+            1037,
+            2550
+          ],
+          [
+            1037,
+            2646
+          ],
+          [
+            684,
+            2646
+          ]
+        ],
+        "text": "poramotors",
+        "confidence": 0.6569804553320424
+      }
+    ],
+    "avg_confidence": 0.301493866472348
+  },
+  "summary": "<|begin_of_box|>### 1. Title  \nConnecting simple averaging, Fisher merging, and RegMean  \n\n\n### 2. Authors  \nTom et al. (affiliation not specified in the slide).  \n\n\n### 3. Main Contribution  \nThe slide presents a unified framework connecting three model merging techniques\u2014simple averaging, Fisher merging, and RegMean. It explores how these methods differ in **parameter weighting** (upweighting/downweighting parameters).  \n\n\n### 4. Methods  \nThe slide formalizes three model merging techniques using a common mathematical structure:  \n- **Simple averaging**: Merged parameters \\( \\theta_{\\text{merged}}} \\) are computed as:  \n  \\[\n  \\theta_{\\text{merged}}} = \\left( \\sum_{i=1}^M I \\right)^{-1} \\left( \\sum_{i=1}^M I \\theta_i \\right)\n  \\]  \n  where \\( I \\) is the identity matrix.  \n\n- **Fisher merging**: Replaces the identity matrix with Fisher information matrices \\( \\hat{F}_i \\):  \n  \\[\n  \\theta_{\\text{merged}}} = \\left( \\sum_{i=1}^M \\hat{F}_i \\right)^{-1} \\left( \\sum_{i=1}^M \\hat{F}_i \\theta_i \\right)\n  \\]  \n\n- **RegMean**: Uses data-dependent matrices \\( \\frac{1}{N_i} Z_i^T Z_i \\) (where \\( Z_i \\) is a data matrix and \\( N_i \\) is the number of samples):  \n  \\[\n  \\theta_{\\text{merged}}} = \\left( \\sum_{i=1}^M \\frac{1}{N_i} Z_i^T Z_i \\right)^{-1} \\left( \\sum_{i=1}^M \\frac{1}{N_i} (Z_i^T Z_i) \\theta_i \\right)\n  \\]  \n\n\n### 5. Results  \nThe slide states that the work \"provides further exploration of different ways of up weighting and down weighting parameters\". While specific metrics (e.g., accuracy, loss) are not visible, the results likely demonstrate how the choice of weighting matrix (identity, Fisher, data-dependent) impacts parameter merging.  \n\n\n### 6. Figures/Charts  \nThe slide contains **three mathematical formulas** (one for each method) that formalize the merged parameter calculation. No other figures (e.g., plots, diagrams) are visible in the description.  \n\n\n### 7. Conclusions  \nThe key takeaway is that **simple averaging, Fisher merging, and RegMean are unified by a common framework of weighted parameter averaging**. The choice of weighting matrix (identity, Fisher, data-dependent) determines how parameters are upweighted or downweighted, providing a flexible approach to model merging.<|end_of_box|>",
+  "model_info": "/home/original_models/GLM-4.6V-FP8",
+  "stage": "complete"
+}

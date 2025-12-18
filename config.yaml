@@ -1,0 +1,34 @@
+# OCR Pipeline Configuration
+
+# vLLM server endpoint
+vllm_endpoint: ""
+vllm_api_key: ""
+
+# Source image paths
+source_paths:
+  slides_dir: "./source_images"
+  pattern: "*.jpg"  # Can be "*.jpg", "*.jpeg", "*.png", etc.
+
+# Output configuration
+output:
+  directory: "conference_analysis"
+  compendium_file: "compendium.md"
+
+# Model configuration
+model:
+  name: "/home/original_models/GLM-4.6V-FP8"
+  max_tokens: 32768
+  temperature: 0.2
+
+# OCR configuration
+ocr:
+  languages: ["en"]
+  gpu: true
+  max_image_dimension: 4096
+
+# Parallel processing configuration
+parallel:
+  ocr_workers: 2  # Number of OCR worker threads
+  vllm_workers: 10  # Number of VLLM worker threads
+  batch_size: 10  # Number of images to process in parallel
+  enable_resume: true  # Skip already processed images

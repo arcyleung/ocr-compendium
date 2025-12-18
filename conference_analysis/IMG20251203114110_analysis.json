@@ -1,0 +1,4376 @@
+{
+  "image_path": "source_images/IMG20251203114110.jpg",
+  "exif_metadata": {
+    "ImageWidth": 4096.0,
+    "ImageLength": 3072.0,
+    "GPSInfo": "{1: 'N', 2: (32.0, 42.0, 26.23), 3: 'W', 4: (117.0, 9.0, 44.7), 5: b'\\x01', 6: 29.5, 7: (19.0, 41.0, 10.0), 27: b'ASCII\\x00\\x00\\x00GPS\\x00', 29: '2025:12:03'}",
+    "ResolutionUnit": 2.0,
+    "ExifOffset": 214.0,
+    "Make": "OnePlus",
+    "Model": "OnePlus 13",
+    "Orientation": 1.0,
+    "DateTime": "2025:12:03 11:41:10",
+    "YCbCrPositioning": 1.0,
+    "XResolution": 72.0,
+    "YResolution": 72.0,
+    "ExifVersion": "0220",
+    "InteropIndex": "R98",
+    "2": "1.0",
+    "DateTimeOriginal": "2025:12:03 11:41:10",
+    "DateTimeDigitized": "2025:12:03 11:41:10",
+    "ComponentsConfiguration": "\u0001\u0002\u0003\u0000",
+    "ShutterSpeedValue": 7.644,
+    "ApertureValue": 1.35,
+    "BrightnessValue": 2.44,
+    "ExposureBiasValue": 0.0,
+    "MaxApertureValue": 1.35,
+    "MeteringMode": 2.0,
+    "LightSource": 21.0,
+    "Flash": 16.0,
+    "FocalLength": 6.06,
+    "UserComment": "ASCII\u0000\u0000\u0000oplus_277872672",
+    "SubsecTime": "731",
+    "OffsetTimeOriginal": "-08:00",
+    "SubsecTimeOriginal": "731",
+    "SubsecTimeDigitized": "731",
+    "ExifImageWidth": 4096.0,
+    "ExifImageHeight": 3072.0,
+    "SensingMethod": 1.0,
+    "ExposureTime": 0.005,
+    "ExifInteroperabilityOffset": 1182.0,
+    "FNumber": 1.6,
+    "SceneType": "\u0001",
+    "ExposureProgram": 2.0,
+    "ISOSpeedRatings": 1000.0,
+    "ExposureMode": 0.0,
+    "FlashPixVersion": "0100",
+    "WhiteBalance": 0.0,
+    "LensModel": "OnePlus 13 back camera 23mm f/1.6",
+    "DigitalZoomRatio": 1.0,
+    "FocalLengthIn35mmFilm": 23.0,
+    "SceneCaptureType": 0.0,
+    "ColorSpace": 1.0,
+    "MakerNote": "{\"Pi\":\"0\",\"tmc\":\"0\",\"cvtm\":\"-1\",\"nightFlag\":\"0\",\"nightMode\": \"-1\",\"asdOut\": [\"0\"],\"apsAsdOut\": [\"0\"],\"clsOut\": [\"0\", \"0\"],\"iso\": \"3834\",\"exp\": \"0\",\"fType\":\"50\",\"bkMode\":\"0\",\"aideblur\":\"0\",\"aisState\":\"8\",\"isAISD\": \"0\",\"hdrFusion\": \"0\",\"algo\": [\"22,37,65,72,62,16,19\"],\"filter\": \":-1\",\"rtbMsg\": \"-1\",\"hdrStat\":\"-1\",\"lightUp\":\"0\"}"
+  },
+  "ocr": {
+    "text": "Federated Multi-armed\nBandits with\nZhang' 4\nXul\nBit-Level\nWang ,\nChen'.\n1\nof\nQiu ' , Lin\n4\nREURAL\nMassachusetts\nGaol4\nPROCESSING\nis bandit problem?\ndegli Studi di\nNational\nA\nproblem in the\nfor\ndecision-r\npontext of online sequential\nMain results\ndistribution\nsample to estimate the\nEpolnc-SE\nreturn as possible\nand collect as high a\nFramework;\nresults\ninformation\non\naccumulated\nEpoch-based\nn\nincemental\nAlgorithmn performance\n(exploitation).\ncuntain\nincreasingly\nurice time slots\n\"Puch\nnlrre\n\"Prt\nn\nAdhntun Difference Communication: =\ncornmunication that ensura Uns\ninformatian quantization and\nmulti-agent bandit problem\nSUT cunstant Ietel\nConsensus Estirnation:\nun\netnator that\n\"Bents und obtaion\nElabal\ncollects te intorma\nU\nmultipte\nastuatiana\nTheoretical Result\nTheorem\n(Upper regret bound) Let & =T-? be the radius of the\nconfidence interval of a random [0,!]-valued Lid\ncould achieve the\nprocess Epolnc-SE\nreults;\nRead Eed\n(a) individual regret:\n0\n'logt)\nK arms; each W. reward Xi \nwith unknown\nAlgorithm performance in homogencous sctting;\nglobal mean\n(6) group regret;\n47! logT )\nVd\nDcch\nMt\nFAUCh\numuy\n4i = Vi\"\n~V where i\" =arg max /i\n(c) communciation cost:\n0\nWNa;' logt\nielk]\nN agents; with each arm access, with unknown local\nTheorem 2 (Lower regret bound) For FMAB problems with any number\nreward Xij i\u20ac [K]j \u20ac [N]\nof aGents; arms; and stochastic rewards\nsatisfying\n4 |\nGausstan\ndistribution; if the graph is connected, any federated bandit algorithm\nVij =\nE[Xij] #t =\nAE; ,kij\nmust incur regrets at least:\nlnua\nN\n[ehct\nVb\nGn\n(a) individual regret:\nN-\"aj\n1\nT)\nT sequential decision rounds: Decision A;(t) of agent i at\nAlgorithm performance in Large-scale multi-#gent setting\ntime slot t\n(6) Group regret:\n4\n45\nT)\nel\nIndividual Regret:\nR(T) = Tr\"\n5\n5-1\nComparison With Existing Works:\n0c\nWjed\nar\nead ]a\nOuFiT\nGroup Regret:\nR(T) = %ji R; (T)\nUL\nedor\n4\nt) Oitliti\nOr\na\na\nAl\nKn\nOkn\nWc\nLaT\nOtate\nOur\nCommunication Cost: the total number of bits consumed\nrtttn\ncommunicating all messages among all agents\nHaoran\nEfficient\nYang\nXuchuang\nCommunications\nNanjing\nHaoxu\nUniversity.\nHao\nUniversity\nYang\".\nYang\nWeopmaiio\nAmherst,\n44*8\nSYSTLMS\nUniversita \nWhat\nMilano.\nKeys\nLaboralory\nNovel \"\nSoltware\nTechnology\nmaking:\nPlavers\n(exploration)\nNumerical\nbased\nExploratice\nhelerugeneuu -\nEuna\nalet\nctting\nHeterogeneous\nditetenlial\nMeDrr\nicn\nfollowing\nV\n'(2.4>0'\nN-'87\"\n0 (5.40=\n(2.a,zo `\n0(24>'\nJop\n'(24po\nJop\nPaj(t)\n7s",
+    "regions": [
+      {
+        "bbox": [
+          [
+            538,
+            378
+          ],
+          [
+            1438,
+            378
+          ],
+          [
+            1438,
+            555
+          ],
+          [
+            538,
+            555
+          ]
+        ],
+        "text": "Federated Multi-armed",
+        "confidence": 0.9978667392352198
+      },
+      {
+        "bbox": [
+          [
+            1425,
+            466
+          ],
+          [
+            1882,
+            466
+          ],
+          [
+            1882,
+            586
+          ],
+          [
+            1425,
+            586
+          ]
+        ],
+        "text": "Bandits with",
+        "confidence": 0.9999919818039221
+      },
+      {
+        "bbox": [
+          [
+            1889,
+            508
+          ],
+          [
+            2189,
+            547
+          ],
+          [
+            2174,
+            620
+          ],
+          [
+            1874,
+            580
+          ]
+        ],
+        "text": "Efficient",
+        "confidence": 0.9992544055809747
+      },
+      {
+        "bbox": [
+          [
+            698,
+            518
+          ],
+          [
+            859,
+            547
+          ],
+          [
+            849,
+            591
+          ],
+          [
+            688,
+            562
+          ]
+        ],
+        "text": "Haoran",
+        "confidence": 0.9997110060355311
+      },
+      {
+        "bbox": [
+          [
+            851,
+            536
+          ],
+          [
+            1044,
+            536
+          ],
+          [
+            1044,
+            613
+          ],
+          [
+            851,
+            613
+          ]
+        ],
+        "text": "Zhang' 4",
+        "confidence": 0.8387030741820946
+      },
+      {
+        "bbox": [
+          [
+            2175,
+            540
+          ],
+          [
+            2500,
+            540
+          ],
+          [
+            2500,
+            648
+          ],
+          [
+            2175,
+            648
+          ]
+        ],
+        "text": "Bit-Level",
+        "confidence": 0.9999122203001136
+      },
+      {
+        "bbox": [
+          [
+            1059,
+            551
+          ],
+          [
+            1178,
+            575
+          ],
+          [
+            1166,
+            627
+          ],
+          [
+            1046,
+            603
+          ]
+        ],
+        "text": "Yang",
+        "confidence": 0.9999155402183533
+      },
+      {
+        "bbox": [
+          [
+            1168,
+            567
+          ],
+          [
+            1285,
+            567
+          ],
+          [
+            1285,
+            622
+          ],
+          [
+            1168,
+            622
+          ]
+        ],
+        "text": "Xul",
+        "confidence": 0.9206510688938844
+      },
+      {
+        "bbox": [
+          [
+            1296,
+            569
+          ],
+          [
+            1507,
+            600
+          ],
+          [
+            1496,
+            654
+          ],
+          [
+            1285,
+            623
+          ]
+        ],
+        "text": "Xuchuang",
+        "confidence": 0.9998736825903173
+      },
+      {
+        "bbox": [
+          [
+            2500,
+            569
+          ],
+          [
+            3028,
+            635
+          ],
+          [
+            3013,
+            707
+          ],
+          [
+            2485,
+            641
+          ]
+        ],
+        "text": "Communications",
+        "confidence": 0.9739526282702681
+      },
+      {
+        "bbox": [
+          [
+            1497,
+            589
+          ],
+          [
+            1647,
+            589
+          ],
+          [
+            1647,
+            665
+          ],
+          [
+            1497,
+            665
+          ]
+        ],
+        "text": "Wang ,",
+        "confidence": 0.43518976644293317
+      },
+      {
+        "bbox": [
+          [
+            723,
+            591
+          ],
+          [
+            906,
+            630
+          ],
+          [
+            891,
+            688
+          ],
+          [
+            707,
+            650
+          ]
+        ],
+        "text": "Nanjing",
+        "confidence": 0.9999987384072065
+      },
+      {
+        "bbox": [
+          [
+            1654,
+            605
+          ],
+          [
+            1789,
+            624
+          ],
+          [
+            1781,
+            667
+          ],
+          [
+            1645,
+            648
+          ]
+        ],
+        "text": "Haoxu",
+        "confidence": 0.9992424824927807
+      },
+      {
+        "bbox": [
+          [
+            906,
+            617
+          ],
+          [
+            1141,
+            652
+          ],
+          [
+            1129,
+            708
+          ],
+          [
+            893,
+            673
+          ]
+        ],
+        "text": "University.",
+        "confidence": 0.6744699684875706
+      },
+      {
+        "bbox": [
+          [
+            1782,
+            618
+          ],
+          [
+            1909,
+            618
+          ],
+          [
+            1909,
+            673
+          ],
+          [
+            1782,
+            673
+          ]
+        ],
+        "text": "Chen'.",
+        "confidence": 0.34407668242403
+      },
+      {
+        "bbox": [
+          [
+            1944,
+            629
+          ],
+          [
+            2032,
+            641
+          ],
+          [
+            2025,
+            686
+          ],
+          [
+            1937,
+            675
+          ]
+        ],
+        "text": "Hao",
+        "confidence": 0.9993203101644205
+      },
+      {
+        "bbox": [
+          [
+            1161,
+            639
+          ],
+          [
+            1380,
+            669
+          ],
+          [
+            1368,
+            725
+          ],
+          [
+            1150,
+            696
+          ]
+        ],
+        "text": "University",
+        "confidence": 0.9921107389592442
+      },
+      {
+        "bbox": [
+          [
+            2023,
+            641
+          ],
+          [
+            2206,
+            641
+          ],
+          [
+            2206,
+            702
+          ],
+          [
+            2023,
+            702
+          ]
+        ],
+        "text": "Qiu ' , Lin",
+        "confidence": 0.5245284736979667
+      },
+      {
+        "bbox": [
+          [
+            2207,
+            653
+          ],
+          [
+            2327,
+            670
+          ],
+          [
+            2318,
+            722
+          ],
+          [
+            2197,
+            705
+          ]
+        ],
+        "text": "Yang\".",
+        "confidence": 0.8041914928355662
+      },
+      {
+        "bbox": [
+          [
+            1134,
+            654
+          ],
+          [
+            1160,
+            654
+          ],
+          [
+            1160,
+            683
+          ],
+          [
+            1134,
+            683
+          ]
+        ],
+        "text": "1",
+        "confidence": 0.39895804248216393
+      },
+      {
+        "bbox": [
+          [
+            3092,
+            662
+          ],
+          [
+            3195,
+            662
+          ],
+          [
+            3195,
+            701
+          ],
+          [
+            3092,
+            701
+          ]
+        ],
+        "text": "REURAL",
+        "confidence": 0.31031111441762643
+      },
+      {
+        "bbox": [
+          [
+            2360,
+            665
+          ],
+          [
+            2464,
+            689
+          ],
+          [
+            2452,
+            734
+          ],
+          [
+            2348,
+            710
+          ]
+        ],
+        "text": "Yang",
+        "confidence": 0.9995576739311218
+      },
+      {
+        "bbox": [
+          [
+            1419,
+            666
+          ],
+          [
+            1711,
+            666
+          ],
+          [
+            1711,
+            740
+          ],
+          [
+            1419,
+            740
+          ]
+        ],
+        "text": "Massachusetts",
+        "confidence": 0.9983387955779937
+      },
+      {
+        "bbox": [
+          [
+            1373,
+            669
+          ],
+          [
+            1427,
+            669
+          ],
+          [
+            1427,
+            713
+          ],
+          [
+            1373,
+            713
+          ]
+        ],
+        "text": "of",
+        "confidence": 0.9386162138886219
+      },
+      {
+        "bbox": [
+          [
+            3196,
+            670
+          ],
+          [
+            3367,
+            693
+          ],
+          [
+            3361,
+            722
+          ],
+          [
+            3191,
+            699
+          ]
+        ],
+        "text": "Weopmaiio",
+        "confidence": 0.06454138034791432
+      },
+      {
+        "bbox": [
+          [
+            2322,
+            674
+          ],
+          [
+            2343,
+            674
+          ],
+          [
+            2343,
+            698
+          ],
+          [
+            2322,
+            698
+          ]
+        ],
+        "text": "4",
+        "confidence": 0.433898632346402
+      },
+      {
+        "bbox": [
+          [
+            2454,
+            678
+          ],
+          [
+            2578,
+            678
+          ],
+          [
+            2578,
+            734
+          ],
+          [
+            2454,
+            734
+          ]
+        ],
+        "text": "Gaol4",
+        "confidence": 0.716521032288954
+      },
+      {
+        "bbox": [
+          [
+            3473,
+            678
+          ],
+          [
+            3739,
+            713
+          ],
+          [
+            3720,
+            815
+          ],
+          [
+            3454,
+            779
+          ]
+        ],
+        "text": "44*8",
+        "confidence": 0.0822291448712349
+      },
+      {
+        "bbox": [
+          [
+            3088,
+            685
+          ],
+          [
+            3254,
+            685
+          ],
+          [
+            3254,
+            735
+          ],
+          [
+            3088,
+            735
+          ]
+        ],
+        "text": "PROCESSING",
+        "confidence": 0.8926331019750356
+      },
+      {
+        "bbox": [
+          [
+            1712,
+            689
+          ],
+          [
+            1889,
+            711
+          ],
+          [
+            1881,
+            757
+          ],
+          [
+            1704,
+            735
+          ]
+        ],
+        "text": "Amherst,",
+        "confidence": 0.6755442971100881
+      },
+      {
+        "bbox": [
+          [
+            3247,
+            697
+          ],
+          [
+            3368,
+            713
+          ],
+          [
+            3362,
+            748
+          ],
+          [
+            3241,
+            732
+          ]
+        ],
+        "text": "SYSTLMS",
+        "confidence": 0.05194693235880432
+      },
+      {
+        "bbox": [
+          [
+            1913,
+            703
+          ],
+          [
+            2117,
+            728
+          ],
+          [
+            2107,
+            780
+          ],
+          [
+            1903,
+            754
+          ]
+        ],
+        "text": "Universita ",
+        "confidence": 0.610290341293832
+      },
+      {
+        "bbox": [
+          [
+            835,
+            716
+          ],
+          [
+            975,
+            734
+          ],
+          [
+            965,
+            788
+          ],
+          [
+            825,
+            770
+          ]
+        ],
+        "text": "What",
+        "confidence": 0.646791043720294
+      },
+      {
+        "bbox": [
+          [
+            2104,
+            726
+          ],
+          [
+            2360,
+            726
+          ],
+          [
+            2360,
+            795
+          ],
+          [
+            2104,
+            795
+          ]
+        ],
+        "text": "degli Studi di",
+        "confidence": 0.9994111141759638
+      },
+      {
+        "bbox": [
+          [
+            962,
+            732
+          ],
+          [
+            1415,
+            732
+          ],
+          [
+            1415,
+            823
+          ],
+          [
+            962,
+            823
+          ]
+        ],
+        "text": "is bandit problem?",
+        "confidence": 0.8993723391796239
+      },
+      {
+        "bbox": [
+          [
+            2361,
+            744
+          ],
+          [
+            2506,
+            763
+          ],
+          [
+            2498,
+            808
+          ],
+          [
+            2352,
+            789
+          ]
+        ],
+        "text": "Milano.",
+        "confidence": 0.9576282707640766
+      },
+      {
+        "bbox": [
+          [
+            2526,
+            759
+          ],
+          [
+            2693,
+            759
+          ],
+          [
+            2693,
+            822
+          ],
+          [
+            2526,
+            822
+          ]
+        ],
+        "text": "National",
+        "confidence": 0.9434860462496457
+      },
+      {
+        "bbox": [
+          [
+            2693,
+            771
+          ],
+          [
+            2777,
+            793
+          ],
+          [
+            2762,
+            842
+          ],
+          [
+            2678,
+            820
+          ]
+        ],
+        "text": "Keys",
+        "confidence": 0.16086527705192566
+      },
+      {
+        "bbox": [
+          [
+            513,
+            780
+          ],
+          [
+            855,
+            780
+          ],
+          [
+            855,
+            867
+          ],
+          [
+            513,
+            867
+          ]
+        ],
+        "text": "problem in the",
+        "confidence": 0.985922876045725
+      },
+      {
+        "bbox": [
+          [
+            2768,
+            780
+          ],
+          [
+            2961,
+            810
+          ],
+          [
+            2951,
+            854
+          ],
+          [
+            2759,
+            824
+          ]
+        ],
+        "text": "Laboralory",
+        "confidence": 0.9923919095069201
+      },
+      {
+        "bbox": [
+          [
+            484,
+            788
+          ],
+          [
+            517,
+            788
+          ],
+          [
+            517,
+            827
+          ],
+          [
+            484,
+            827
+          ]
+        ],
+        "text": "A",
+        "confidence": 0.9895093462699975
+      },
+      {
+        "bbox": [
+          [
+            3017,
+            804
+          ],
+          [
+            3127,
+            821
+          ],
+          [
+            3118,
+            864
+          ],
+          [
+            3008,
+            848
+          ]
+        ],
+        "text": "Novel \"",
+        "confidence": 0.4174133670716822
+      },
+      {
+        "bbox": [
+          [
+            2957,
+            806
+          ],
+          [
+            3014,
+            806
+          ],
+          [
+            3014,
+            847
+          ],
+          [
+            2957,
+            847
+          ]
+        ],
+        "text": "for",
+        "confidence": 0.5395036476504833
+      },
+      {
+        "bbox": [
+          [
+            3122,
+            814
+          ],
+          [
+            3274,
+            837
+          ],
+          [
+            3266,
+            879
+          ],
+          [
+            3113,
+            857
+          ]
+        ],
+        "text": "Soltware",
+        "confidence": 0.9617395164341981
+      },
+      {
+        "bbox": [
+          [
+            843,
+            815
+          ],
+          [
+            1430,
+            815
+          ],
+          [
+            1430,
+            914
+          ],
+          [
+            843,
+            914
+          ]
+        ],
+        "text": "pontext of online sequential",
+        "confidence": 0.9104639450711485
+      },
+      {
+        "bbox": [
+          [
+            3273,
+            826
+          ],
+          [
+            3464,
+            859
+          ],
+          [
+            3453,
+            905
+          ],
+          [
+            3263,
+            871
+          ]
+        ],
+        "text": "Technology",
+        "confidence": 0.9958041886632134
+      },
+      {
+        "bbox": [
+          [
+            2259,
+            833
+          ],
+          [
+            2534,
+            833
+          ],
+          [
+            2534,
+            905
+          ],
+          [
+            2259,
+            905
+          ]
+        ],
+        "text": "Main results",
+        "confidence": 0.9117819966612608
+      },
+      {
+        "bbox": [
+          [
+            472,
+            837
+          ],
+          [
+            682,
+            837
+          ],
+          [
+            682,
+            903
+          ],
+          [
+            472,
+            903
+          ]
+        ],
+        "text": "decision-r",
+        "confidence": 0.6601797521267959
+      },
+      {
+        "bbox": [
+          [
+            674,
+            842
+          ],
+          [
+            856,
+            878
+          ],
+          [
+            842,
+            933
+          ],
+          [
+            660,
+            897
+          ]
+        ],
+        "text": "making:",
+        "confidence": 0.8361584765702864
+      },
+      {
+        "bbox": [
+          [
+            852,
+            867
+          ],
+          [
+            1016,
+            896
+          ],
+          [
+            1005,
+            946
+          ],
+          [
+            840,
+            917
+          ]
+        ],
+        "text": "Plavers",
+        "confidence": 0.7594037743271917
+      },
+      {
+        "bbox": [
+          [
+            465,
+            890
+          ],
+          [
+            735,
+            890
+          ],
+          [
+            735,
+            967
+          ],
+          [
+            465,
+            967
+          ]
+        ],
+        "text": "distribution",
+        "confidence": 0.9698939302142758
+      },
+      {
+        "bbox": [
+          [
+            1007,
+            892
+          ],
+          [
+            1484,
+            892
+          ],
+          [
+            1484,
+            972
+          ],
+          [
+            1007,
+            972
+          ]
+        ],
+        "text": "sample to estimate the",
+        "confidence": 0.7453634144989761
+      },
+      {
+        "bbox": [
+          [
+            732,
+            913
+          ],
+          [
+            1026,
+            946
+          ],
+          [
+            1016,
+            999
+          ],
+          [
+            722,
+            965
+          ]
+        ],
+        "text": "(exploration)",
+        "confidence": 0.7512998805829343
+      },
+      {
+        "bbox": [
+          [
+            3308,
+            919
+          ],
+          [
+            3509,
+            946
+          ],
+          [
+            3499,
+            994
+          ],
+          [
+            3299,
+            968
+          ]
+        ],
+        "text": "Numerical",
+        "confidence": 0.9997847759151639
+      },
+      {
+        "bbox": [
+          [
+            1836,
+            927
+          ],
+          [
+            2010,
+            927
+          ],
+          [
+            2010,
+            976
+          ],
+          [
+            1836,
+            976
+          ]
+        ],
+        "text": "Epolnc-SE",
+        "confidence": 0.9824428528369265
+      },
+      {
+        "bbox": [
+          [
+            2003,
+            938
+          ],
+          [
+            2204,
+            938
+          ],
+          [
+            2204,
+            995
+          ],
+          [
+            2003,
+            995
+          ]
+        ],
+        "text": "Framework;",
+        "confidence": 0.9881876953296765
+      },
+      {
+        "bbox": [
+          [
+            1013,
+            946
+          ],
+          [
+            1431,
+            946
+          ],
+          [
+            1431,
+            1032
+          ],
+          [
+            1013,
+            1032
+          ]
+        ],
+        "text": "and collect as high a",
+        "confidence": 0.6752157870364459
+      },
+      {
+        "bbox": [
+          [
+            3501,
+            953
+          ],
+          [
+            3631,
+            953
+          ],
+          [
+            3631,
+            998
+          ],
+          [
+            3501,
+            998
+          ]
+        ],
+        "text": "results",
+        "confidence": 0.6309828603127772
+      },
+      {
+        "bbox": [
+          [
+            460,
+            955
+          ],
+          [
+            861,
+            955
+          ],
+          [
+            861,
+            1033
+          ],
+          [
+            460,
+            1033
+          ]
+        ],
+        "text": "return as possible",
+        "confidence": 0.989883313112853
+      },
+      {
+        "bbox": [
+          [
+            860,
+            981
+          ],
+          [
+            996,
+            1001
+          ],
+          [
+            987,
+            1046
+          ],
+          [
+            851,
+            1026
+          ]
+        ],
+        "text": "based",
+        "confidence": 0.9994765131493273
+      },
+      {
+        "bbox": [
+          [
+            1871,
+            1000
+          ],
+          [
+            2053,
+            1000
+          ],
+          [
+            2053,
+            1048
+          ],
+          [
+            1871,
+            1048
+          ]
+        ],
+        "text": "Epoch-based",
+        "confidence": 0.7199854155869123
+      },
+      {
+        "bbox": [
+          [
+            1055,
+            1003
+          ],
+          [
+            1331,
+            1003
+          ],
+          [
+            1331,
+            1071
+          ],
+          [
+            1055,
+            1071
+          ]
+        ],
+        "text": "accumulated",
+        "confidence": 0.9999951836366385
+      },
+      {
+        "bbox": [
+          [
+            995,
+            1005
+          ],
+          [
+            1059,
+            1005
+          ],
+          [
+            1059,
+            1046
+          ],
+          [
+            995,
+            1046
+          ]
+        ],
+        "text": "on",
+        "confidence": 0.9771232228442694
+      },
+      {
+        "bbox": [
+          [
+            2050,
+            1007
+          ],
+          [
+            2221,
+            1031
+          ],
+          [
+            2212,
+            1072
+          ],
+          [
+            2042,
+            1048
+          ]
+        ],
+        "text": "Exploratice",
+        "confidence": 0.5357683566070123
+      },
+      {
+        "bbox": [
+          [
+            453,
+            1008
+          ],
+          [
+            728,
+            1008
+          ],
+          [
+            728,
+            1080
+          ],
+          [
+            453,
+            1080
+          ]
+        ],
+        "text": "information",
+        "confidence": 0.999959743359008
+      },
+      {
+        "bbox": [
+          [
+            3044,
+            1015
+          ],
+          [
+            3376,
+            1015
+          ],
+          [
+            3376,
+            1081
+          ],
+          [
+            3044,
+            1081
+          ]
+        ],
+        "text": "Algorithmn performance",
+        "confidence": 0.35973258732524116
+      },
+      {
+        "bbox": [
+          [
+            715,
+            1024
+          ],
+          [
+            1037,
+            1024
+          ],
+          [
+            1037,
+            1116
+          ],
+          [
+            715,
+            1116
+          ]
+        ],
+        "text": "(exploitation).",
+        "confidence": 0.9843268118771717
+      },
+      {
+        "bbox": [
+          [
+            2260,
+            1032
+          ],
+          [
+            2423,
+            1032
+          ],
+          [
+            2423,
+            1073
+          ],
+          [
+            2260,
+            1073
+          ]
+        ],
+        "text": "incemental",
+        "confidence": 0.8524986608151182
+      },
+      {
+        "bbox": [
+          [
+            2222,
+            1034
+          ],
+          [
+            2261,
+            1034
+          ],
+          [
+            2261,
+            1061
+          ],
+          [
+            2222,
+            1061
+          ]
+        ],
+        "text": "n",
+        "confidence": 0.9584878621908501
+      },
+      {
+        "bbox": [
+          [
+            1969,
+            1039
+          ],
+          [
+            2147,
+            1039
+          ],
+          [
+            2147,
+            1100
+          ],
+          [
+            1969,
+            1100
+          ]
+        ],
+        "text": "increasingly",
+        "confidence": 0.9832980603992705
+      },
+      {
+        "bbox": [
+          [
+            3404,
+            1042
+          ],
+          [
+            3606,
+            1068
+          ],
+          [
+            3598,
+            1110
+          ],
+          [
+            3396,
+            1084
+          ]
+        ],
+        "text": "helerugeneuu -",
+        "confidence": 0.20105304224684273
+      },
+      {
+        "bbox": [
+          [
+            3370,
+            1044
+          ],
+          [
+            3406,
+            1044
+          ],
+          [
+            3406,
+            1077
+          ],
+          [
+            3370,
+            1077
+          ]
+        ],
+        "text": "n",
+        "confidence": 0.9774852059384251
+      },
+      {
+        "bbox": [
+          [
+            2505,
+            1046
+          ],
+          [
+            2598,
+            1058
+          ],
+          [
+            2593,
+            1088
+          ],
+          [
+            2500,
+            1076
+          ]
+        ],
+        "text": "Euna",
+        "confidence": 0.06017833575606346
+      },
+      {
+        "bbox": [
+          [
+            1873,
+            1047
+          ],
+          [
+            1976,
+            1047
+          ],
+          [
+            1976,
+            1074
+          ],
+          [
+            1873,
+            1074
+          ]
+        ],
+        "text": "cuntain",
+        "confidence": 0.7378652936889366
+      },
+      {
+        "bbox": [
+          [
+            2420,
+            1047
+          ],
+          [
+            2504,
+            1047
+          ],
+          [
+            2504,
+            1080
+          ],
+          [
+            2420,
+            1080
+          ]
+        ],
+        "text": "\"Puch",
+        "confidence": 0.7764718335415872
+      },
+      {
+        "bbox": [
+          [
+            2590,
+            1047
+          ],
+          [
+            2683,
+            1047
+          ],
+          [
+            2683,
+            1089
+          ],
+          [
+            2590,
+            1089
+          ]
+        ],
+        "text": "nlrre",
+        "confidence": 0.10762413538144511
+      },
+      {
+        "bbox": [
+          [
+            2680,
+            1057
+          ],
+          [
+            2743,
+            1067
+          ],
+          [
+            2738,
+            1093
+          ],
+          [
+            2675,
+            1084
+          ]
+        ],
+        "text": "alet",
+        "confidence": 0.22751814126968384
+      },
+      {
+        "bbox": [
+          [
+            3600,
+            1059
+          ],
+          [
+            3705,
+            1076
+          ],
+          [
+            3697,
+            1113
+          ],
+          [
+            3592,
+            1096
+          ]
+        ],
+        "text": "ctting",
+        "confidence": 0.42763287975559106
+      },
+      {
+        "bbox": [
+          [
+            2144,
+            1064
+          ],
+          [
+            2351,
+            1064
+          ],
+          [
+            2351,
+            1100
+          ],
+          [
+            2144,
+            1100
+          ]
+        ],
+        "text": "urice time slots",
+        "confidence": 0.21338232810203211
+      },
+      {
+        "bbox": [
+          [
+            2740,
+            1070
+          ],
+          [
+            2834,
+            1070
+          ],
+          [
+            2834,
+            1096
+          ],
+          [
+            2740,
+            1096
+          ]
+        ],
+        "text": "\"Prt",
+        "confidence": 0.06038743630051613
+      },
+      {
+        "bbox": [
+          [
+            1864,
+            1101
+          ],
+          [
+            2372,
+            1101
+          ],
+          [
+            2372,
+            1179
+          ],
+          [
+            1864,
+            1179
+          ]
+        ],
+        "text": "Adhntun Difference Communication: =",
+        "confidence": 0.28582688252825866
+      },
+      {
+        "bbox": [
+          [
+            550,
+            1115
+          ],
+          [
+            949,
+            1160
+          ],
+          [
+            938,
+            1223
+          ],
+          [
+            538,
+            1177
+          ]
+        ],
+        "text": "Heterogeneous",
+        "confidence": 0.9999293760533574
+      },
+      {
+        "bbox": [
+          [
+            2362,
+            1139
+          ],
+          [
+            2746,
+            1139
+          ],
+          [
+            2746,
+            1194
+          ],
+          [
+            2362,
+            1194
+          ]
+        ],
+        "text": "informatian quantization and",
+        "confidence": 0.6472776026495697
+      },
+      {
+        "bbox": [
+          [
+            1866,
+            1143
+          ],
+          [
+            2282,
+            1143
+          ],
+          [
+            2282,
+            1200
+          ],
+          [
+            1866,
+            1200
+          ]
+        ],
+        "text": "cornmunication that ensura Uns",
+        "confidence": 0.18509680336123982
+      },
+      {
+        "bbox": [
+          [
+            934,
+            1143
+          ],
+          [
+            1606,
+            1143
+          ],
+          [
+            1606,
+            1254
+          ],
+          [
+            934,
+            1254
+          ]
+        ],
+        "text": "multi-agent bandit problem",
+        "confidence": 0.8356233076690112
+      },
+      {
+        "bbox": [
+          [
+            2745,
+            1160
+          ],
+          [
+            2886,
+            1175
+          ],
+          [
+            2882,
+            1205
+          ],
+          [
+            2740,
+            1189
+          ]
+        ],
+        "text": "ditetenlial",
+        "confidence": 0.23586427598234533
+      },
+      {
+        "bbox": [
+          [
+            2281,
+            1172
+          ],
+          [
+            2394,
+            1186
+          ],
+          [
+            2389,
+            1214
+          ],
+          [
+            2276,
+            1200
+          ]
+        ],
+        "text": "MeDrr",
+        "confidence": 0.004424348974524021
+      },
+      {
+        "bbox": [
+          [
+            2393,
+            1181
+          ],
+          [
+            2636,
+            1181
+          ],
+          [
+            2636,
+            1219
+          ],
+          [
+            2393,
+            1219
+          ]
+        ],
+        "text": "SUT cunstant Ietel",
+        "confidence": 0.23317125939590905
+      },
+      {
+        "bbox": [
+          [
+            1866,
+            1210
+          ],
+          [
+            2175,
+            1210
+          ],
+          [
+            2175,
+            1267
+          ],
+          [
+            1866,
+            1267
+          ]
+        ],
+        "text": "Consensus Estirnation:",
+        "confidence": 0.4439408046299136
+      },
+      {
+        "bbox": [
+          [
+            2207,
+            1237
+          ],
+          [
+            2396,
+            1237
+          ],
+          [
+            2396,
+            1273
+          ],
+          [
+            2207,
+            1273
+          ]
+        ],
+        "text": "etnator that",
+        "confidence": 0.36588369844807
+      },
+      {
+        "bbox": [
+          [
+            2171,
+            1240
+          ],
+          [
+            2209,
+            1240
+          ],
+          [
+            2209,
+            1261
+          ],
+          [
+            2171,
+            1261
+          ]
+        ],
+        "text": "un",
+        "confidence": 0.5587930556193133
+      },
+      {
+        "bbox": [
+          [
+            2393,
+            1248
+          ],
+          [
+            2646,
+            1248
+          ],
+          [
+            2646,
+            1286
+          ],
+          [
+            2393,
+            1286
+          ]
+        ],
+        "text": "collects te intorma",
+        "confidence": 0.11603016789328256
+      },
+      {
+        "bbox": [
+          [
+            1865,
+            1257
+          ],
+          [
+            2131,
+            1257
+          ],
+          [
+            2131,
+            1296
+          ],
+          [
+            1865,
+            1296
+          ]
+        ],
+        "text": "\"Bents und obtaion",
+        "confidence": 0.5634804767731778
+      },
+      {
+        "bbox": [
+          [
+            2642,
+            1259
+          ],
+          [
+            2698,
+            1266
+          ],
+          [
+            2693,
+            1293
+          ],
+          [
+            2638,
+            1285
+          ]
+        ],
+        "text": "icn",
+        "confidence": 0.11577675463705357
+      },
+      {
+        "bbox": [
+          [
+            2147,
+            1264
+          ],
+          [
+            2239,
+            1264
+          ],
+          [
+            2239,
+            1305
+          ],
+          [
+            2147,
+            1305
+          ]
+        ],
+        "text": "Elabal",
+        "confidence": 0.3407856445576349
+      },
+      {
+        "bbox": [
+          [
+            2726,
+            1264
+          ],
+          [
+            2844,
+            1264
+          ],
+          [
+            2844,
+            1302
+          ],
+          [
+            2726,
+            1302
+          ]
+        ],
+        "text": "multipte",
+        "confidence": 0.34764714269272584
+      },
+      {
+        "bbox": [
+          [
+            2699,
+            1269
+          ],
+          [
+            2727,
+            1269
+          ],
+          [
+            2727,
+            1290
+          ],
+          [
+            2699,
+            1290
+          ]
+        ],
+        "text": "U",
+        "confidence": 0.07785489426524705
+      },
+      {
+        "bbox": [
+          [
+            2238,
+            1278
+          ],
+          [
+            2386,
+            1278
+          ],
+          [
+            2386,
+            1307
+          ],
+          [
+            2238,
+            1307
+          ]
+        ],
+        "text": "astuatiana",
+        "confidence": 0.08599926714199486
+      },
+      {
+        "bbox": [
+          [
+            1817,
+            1436
+          ],
+          [
+            2119,
+            1436
+          ],
+          [
+            2119,
+            1496
+          ],
+          [
+            1817,
+            1496
+          ]
+        ],
+        "text": "Theoretical Result",
+        "confidence": 0.9466436876172769
+      },
+      {
+        "bbox": [
+          [
+            1814,
+            1511
+          ],
+          [
+            1970,
+            1511
+          ],
+          [
+            1970,
+            1563
+          ],
+          [
+            1814,
+            1563
+          ]
+        ],
+        "text": "Theorem",
+        "confidence": 0.7975412418765664
+      },
+      {
+        "bbox": [
+          [
+            1987,
+            1520
+          ],
+          [
+            2799,
+            1520
+          ],
+          [
+            2799,
+            1596
+          ],
+          [
+            1987,
+            1596
+          ]
+        ],
+        "text": "(Upper regret bound) Let & =T-? be the radius of the",
+        "confidence": 0.49767947368999144
+      },
+      {
+        "bbox": [
+          [
+            1807,
+            1554
+          ],
+          [
+            2553,
+            1554
+          ],
+          [
+            2553,
+            1628
+          ],
+          [
+            1807,
+            1628
+          ]
+        ],
+        "text": "confidence interval of a random [0,!]-valued Lid",
+        "confidence": 0.1388415702398712
+      },
+      {
+        "bbox": [
+          [
+            2550,
+            1593
+          ],
+          [
+            2835,
+            1593
+          ],
+          [
+            2835,
+            1638
+          ],
+          [
+            2550,
+            1638
+          ]
+        ],
+        "text": "process Epolnc-SE",
+        "confidence": 0.6832090474500158
+      },
+      {
+        "bbox": [
+          [
+            1810,
+            1599
+          ],
+          [
+            2087,
+            1599
+          ],
+          [
+            2087,
+            1648
+          ],
+          [
+            1810,
+            1648
+          ]
+        ],
+        "text": "could achieve the",
+        "confidence": 0.8457857089439043
+      },
+      {
+        "bbox": [
+          [
+            2086,
+            1601
+          ],
+          [
+            2243,
+            1621
+          ],
+          [
+            2235,
+            1663
+          ],
+          [
+            2078,
+            1644
+          ]
+        ],
+        "text": "following",
+        "confidence": 0.6767420334533503
+      },
+      {
+        "bbox": [
+          [
+            2233,
+            1619
+          ],
+          [
+            2351,
+            1619
+          ],
+          [
+            2351,
+            1657
+          ],
+          [
+            2233,
+            1657
+          ]
+        ],
+        "text": "reults;",
+        "confidence": 0.17230846295231783
+      },
+      {
+        "bbox": [
+          [
+            3104,
+            1663
+          ],
+          [
+            3157,
+            1676
+          ],
+          [
+            3149,
+            1704
+          ],
+          [
+            3097,
+            1691
+          ]
+        ],
+        "text": "V",
+        "confidence": 0.012552664016883597
+      },
+      {
+        "bbox": [
+          [
+            3153,
+            1674
+          ],
+          [
+            3266,
+            1674
+          ],
+          [
+            3266,
+            1704
+          ],
+          [
+            3153,
+            1704
+          ]
+        ],
+        "text": "Read Eed",
+        "confidence": 0.05749915077361878
+      },
+      {
+        "bbox": [
+          [
+            2227,
+            1681
+          ],
+          [
+            2362,
+            1709
+          ],
+          [
+            2346,
+            1774
+          ],
+          [
+            2211,
+            1745
+          ]
+        ],
+        "text": "'(2.4>0'",
+        "confidence": 0.18752760437536362
+      },
+      {
+        "bbox": [
+          [
+            1803,
+            1682
+          ],
+          [
+            2137,
+            1682
+          ],
+          [
+            2137,
+            1742
+          ],
+          [
+            1803,
+            1742
+          ]
+        ],
+        "text": "(a) individual regret:",
+        "confidence": 0.8121398777646931
+      },
+      {
+        "bbox": [
+          [
+            2343,
+            1690
+          ],
+          [
+            2449,
+            1706
+          ],
+          [
+            2440,
+            1753
+          ],
+          [
+            2334,
+            1737
+          ]
+        ],
+        "text": "N-'87\"",
+        "confidence": 0.024701199473461527
+      },
+      {
+        "bbox": [
+          [
+            2199,
+            1700
+          ],
+          [
+            2232,
+            1700
+          ],
+          [
+            2232,
+            1736
+          ],
+          [
+            2199,
+            1736
+          ]
+        ],
+        "text": "0",
+        "confidence": 0.9994058299773236
+      },
+      {
+        "bbox": [
+          [
+            2448,
+            1704
+          ],
+          [
+            2549,
+            1704
+          ],
+          [
+            2549,
+            1761
+          ],
+          [
+            2448,
+            1761
+          ]
+        ],
+        "text": "'logt)",
+        "confidence": 0.7145365008207085
+      },
+      {
+        "bbox": [
+          [
+            477,
+            1734
+          ],
+          [
+            1082,
+            1734
+          ],
+          [
+            1082,
+            1818
+          ],
+          [
+            477,
+            1818
+          ]
+        ],
+        "text": "K arms; each W. reward Xi ",
+        "confidence": 0.49471670063346906
+      },
+      {
+        "bbox": [
+          [
+            3035,
+            1739
+          ],
+          [
+            3732,
+            1739
+          ],
+          [
+            3732,
+            1808
+          ],
+          [
+            3035,
+            1808
+          ]
+        ],
+        "text": "Algorithm performance in homogencous sctting;",
+        "confidence": 0.6865206359993565
+      },
+      {
+        "bbox": [
+          [
+            1099,
+            1755
+          ],
+          [
+            1404,
+            1755
+          ],
+          [
+            1404,
+            1816
+          ],
+          [
+            1099,
+            1816
+          ]
+        ],
+        "text": "with unknown",
+        "confidence": 0.9997708606406925
+      },
+      {
+        "bbox": [
+          [
+            1403,
+            1767
+          ],
+          [
+            1660,
+            1767
+          ],
+          [
+            1660,
+            1829
+          ],
+          [
+            1403,
+            1829
+          ]
+        ],
+        "text": "global mean",
+        "confidence": 0.9988403611216965
+      },
+      {
+        "bbox": [
+          [
+            2195,
+            1776
+          ],
+          [
+            2349,
+            1798
+          ],
+          [
+            2338,
+            1858
+          ],
+          [
+            2184,
+            1836
+          ]
+        ],
+        "text": "0 (5.40=",
+        "confidence": 0.16062690473624405
+      },
+      {
+        "bbox": [
+          [
+            1800,
+            1781
+          ],
+          [
+            2068,
+            1781
+          ],
+          [
+            2068,
+            1834
+          ],
+          [
+            1800,
+            1834
+          ]
+        ],
+        "text": "(6) group regret;",
+        "confidence": 0.5102920106246637
+      },
+      {
+        "bbox": [
+          [
+            2335,
+            1797
+          ],
+          [
+            2490,
+            1797
+          ],
+          [
+            2490,
+            1853
+          ],
+          [
+            2335,
+            1853
+          ]
+        ],
+        "text": "47! logT )",
+        "confidence": 0.2828083959708086
+      },
+      {
+        "bbox": [
+          [
+            476,
+            1810
+          ],
+          [
+            535,
+            1810
+          ],
+          [
+            535,
+            1860
+          ],
+          [
+            476,
+            1860
+          ]
+        ],
+        "text": "Mt",
+        "confidence": 0.34669572509527435
+      },
+      {
+        "bbox": [
+          [
+            3151,
+            1816
+          ],
+          [
+            3197,
+            1816
+          ],
+          [
+            3197,
+            1837
+          ],
+          [
+            3151,
+            1837
+          ]
+        ],
+        "text": "Vd",
+        "confidence": 0.04843984881100065
+      },
+      {
+        "bbox": [
+          [
+            3278,
+            1818
+          ],
+          [
+            3362,
+            1818
+          ],
+          [
+            3362,
+            1845
+          ],
+          [
+            3278,
+            1845
+          ]
+        ],
+        "text": "Dcch",
+        "confidence": 0.3281179964542389
+      },
+      {
+        "bbox": [
+          [
+            3431,
+            1825
+          ],
+          [
+            3528,
+            1825
+          ],
+          [
+            3528,
+            1851
+          ],
+          [
+            3431,
+            1851
+          ]
+        ],
+        "text": "FAUCh",
+        "confidence": 0.03214079920708044
+      },
+      {
+        "bbox": [
+          [
+            3598,
+            1831
+          ],
+          [
+            3707,
+            1831
+          ],
+          [
+            3707,
+            1858
+          ],
+          [
+            3598,
+            1858
+          ]
+        ],
+        "text": "umuy",
+        "confidence": 0.08533203601837158
+      },
+      {
+        "bbox": [
+          [
+            519,
+            1867
+          ],
+          [
+            728,
+            1867
+          ],
+          [
+            728,
+            1931
+          ],
+          [
+            519,
+            1931
+          ]
+        ],
+        "text": "4i = Vi\"",
+        "confidence": 0.46931537845711874
+      },
+      {
+        "bbox": [
+          [
+            733,
+            1870
+          ],
+          [
+            1337,
+            1870
+          ],
+          [
+            1337,
+            1945
+          ],
+          [
+            733,
+            1945
+          ]
+        ],
+        "text": "~V where i\" =arg max /i",
+        "confidence": 0.22034415082659942
+      },
+      {
+        "bbox": [
+          [
+            2218,
+            1875
+          ],
+          [
+            2350,
+            1894
+          ],
+          [
+            2337,
+            1958
+          ],
+          [
+            2205,
+            1939
+          ]
+        ],
+        "text": "(2.a,zo `",
+        "confidence": 0.07142590754482463
+      },
+      {
+        "bbox": [
+          [
+            1798,
+            1881
+          ],
+          [
+            2172,
+            1881
+          ],
+          [
+            2172,
+            1926
+          ],
+          [
+            1798,
+            1926
+          ]
+        ],
+        "text": "(c) communciation cost:",
+        "confidence": 0.7884064871940878
+      },
+      {
+        "bbox": [
+          [
+            2332,
+            1890
+          ],
+          [
+            2532,
+            1890
+          ],
+          [
+            2532,
+            1943
+          ],
+          [
+            2332,
+            1943
+          ]
+        ],
+        "text": "WNa;' logt",
+        "confidence": 0.32556211462464846
+      },
+      {
+        "bbox": [
+          [
+            2190,
+            1892
+          ],
+          [
+            2219,
+            1892
+          ],
+          [
+            2219,
+            1928
+          ],
+          [
+            2190,
+            1928
+          ]
+        ],
+        "text": "0",
+        "confidence": 0.9287324348583846
+      },
+      {
+        "bbox": [
+          [
+            1174,
+            1920
+          ],
+          [
+            1276,
+            1920
+          ],
+          [
+            1276,
+            1964
+          ],
+          [
+            1174,
+            1964
+          ]
+        ],
+        "text": "ielk]",
+        "confidence": 0.41494423859823865
+      },
+      {
+        "bbox": [
+          [
+            461,
+            1952
+          ],
+          [
+            1583,
+            1952
+          ],
+          [
+            1583,
+            2025
+          ],
+          [
+            461,
+            2025
+          ]
+        ],
+        "text": "N agents; with each arm access, with unknown local",
+        "confidence": 0.6210091705541793
+      },
+      {
+        "bbox": [
+          [
+            1795,
+            1967
+          ],
+          [
+            2888,
+            1967
+          ],
+          [
+            2888,
+            2035
+          ],
+          [
+            1795,
+            2035
+          ]
+        ],
+        "text": "Theorem 2 (Lower regret bound) For FMAB problems with any number",
+        "confidence": 0.8548275433209048
+      },
+      {
+        "bbox": [
+          [
+            451,
+            2016
+          ],
+          [
+            1081,
+            2016
+          ],
+          [
+            1081,
+            2089
+          ],
+          [
+            451,
+            2089
+          ]
+        ],
+        "text": "reward Xij i\u20ac [K]j \u20ac [N]",
+        "confidence": 0.6789685878764266
+      },
+      {
+        "bbox": [
+          [
+            1792,
+            2016
+          ],
+          [
+            2403,
+            2016
+          ],
+          [
+            2403,
+            2060
+          ],
+          [
+            1792,
+            2060
+          ]
+        ],
+        "text": "of aGents; arms; and stochastic rewards",
+        "confidence": 0.5340224739676009
+      },
+      {
+        "bbox": [
+          [
+            2394,
+            2018
+          ],
+          [
+            2553,
+            2018
+          ],
+          [
+            2553,
+            2075
+          ],
+          [
+            2394,
+            2075
+          ]
+        ],
+        "text": "satisfying",
+        "confidence": 0.9744766617764656
+      },
+      {
+        "bbox": [
+          [
+            2614,
+            2028
+          ],
+          [
+            2758,
+            2028
+          ],
+          [
+            2758,
+            2066
+          ],
+          [
+            2614,
+            2066
+          ]
+        ],
+        "text": "Gausstan",
+        "confidence": 0.49867697652456244
+      },
+      {
+        "bbox": [
+          [
+            2551,
+            2033
+          ],
+          [
+            2600,
+            2033
+          ],
+          [
+            2600,
+            2066
+          ],
+          [
+            2551,
+            2066
+          ]
+        ],
+        "text": "4 |",
+        "confidence": 0.4268100408385534
+      },
+      {
+        "bbox": [
+          [
+            1789,
+            2055
+          ],
+          [
+            2843,
+            2055
+          ],
+          [
+            2843,
+            2117
+          ],
+          [
+            1789,
+            2117
+          ]
+        ],
+        "text": "distribution; if the graph is connected, any federated bandit algorithm",
+        "confidence": 0.7172787475243245
+      },
+      {
+        "bbox": [
+          [
+            938,
+            2076
+          ],
+          [
+            1183,
+            2076
+          ],
+          [
+            1183,
+            2184
+          ],
+          [
+            938,
+            2184
+          ]
+        ],
+        "text": "AE; ,kij",
+        "confidence": 0.036442403802606965
+      },
+      {
+        "bbox": [
+          [
+            646,
+            2091
+          ],
+          [
+            947,
+            2091
+          ],
+          [
+            947,
+            2176
+          ],
+          [
+            646,
+            2176
+          ]
+        ],
+        "text": "E[Xij] #t =",
+        "confidence": 0.2520324702307206
+      },
+      {
+        "bbox": [
+          [
+            1789,
+            2100
+          ],
+          [
+            2212,
+            2100
+          ],
+          [
+            2212,
+            2151
+          ],
+          [
+            1789,
+            2151
+          ]
+        ],
+        "text": "must incur regrets at least:",
+        "confidence": 0.7168418007399764
+      },
+      {
+        "bbox": [
+          [
+            503,
+            2107
+          ],
+          [
+            651,
+            2107
+          ],
+          [
+            651,
+            2168
+          ],
+          [
+            503,
+            2168
+          ]
+        ],
+        "text": "Vij =",
+        "confidence": 0.3645161422908764
+      },
+      {
+        "bbox": [
+          [
+            3086,
+            2135
+          ],
+          [
+            3195,
+            2135
+          ],
+          [
+            3195,
+            2168
+          ],
+          [
+            3086,
+            2168
+          ]
+        ],
+        "text": "lnua",
+        "confidence": 0.08111155033111572
+      },
+      {
+        "bbox": [
+          [
+            947,
+            2137
+          ],
+          [
+            988,
+            2137
+          ],
+          [
+            988,
+            2179
+          ],
+          [
+            947,
+            2179
+          ]
+        ],
+        "text": "N",
+        "confidence": 0.8365285125746738
+      },
+      {
+        "bbox": [
+          [
+            3452,
+            2146
+          ],
+          [
+            3510,
+            2146
+          ],
+          [
+            3510,
+            2179
+          ],
+          [
+            3452,
+            2179
+          ]
+        ],
+        "text": "Gn",
+        "confidence": 0.3739114571827168
+      },
+      {
+        "bbox": [
+          [
+            3195,
+            2149
+          ],
+          [
+            3255,
+            2149
+          ],
+          [
+            3255,
+            2170
+          ],
+          [
+            3195,
+            2170
+          ]
+        ],
+        "text": "[ehct",
+        "confidence": 0.01441409338626705
+      },
+      {
+        "bbox": [
+          [
+            3419,
+            2152
+          ],
+          [
+            3447,
+            2152
+          ],
+          [
+            3447,
+            2173
+          ],
+          [
+            3419,
+            2173
+          ]
+        ],
+        "text": "Vb",
+        "confidence": 0.344333507164403
+      },
+      {
+        "bbox": [
+          [
+            2188,
+            2174
+          ],
+          [
+            2344,
+            2204
+          ],
+          [
+            2329,
+            2264
+          ],
+          [
+            2173,
+            2234
+          ]
+        ],
+        "text": "0(24>'",
+        "confidence": 0.16608355702240174
+      },
+      {
+        "bbox": [
+          [
+            2326,
+            2186
+          ],
+          [
+            2435,
+            2186
+          ],
+          [
+            2435,
+            2242
+          ],
+          [
+            2326,
+            2242
+          ]
+        ],
+        "text": "N-\"aj",
+        "confidence": 0.12859491885062121
+      },
+      {
+        "bbox": [
+          [
+            2441,
+            2189
+          ],
+          [
+            2505,
+            2204
+          ],
+          [
+            2494,
+            2247
+          ],
+          [
+            2430,
+            2232
+          ]
+        ],
+        "text": "Jop",
+        "confidence": 0.3547010543755586
+      },
+      {
+        "bbox": [
+          [
+            1784,
+            2191
+          ],
+          [
+            2125,
+            2191
+          ],
+          [
+            2125,
+            2244
+          ],
+          [
+            1784,
+            2244
+          ]
+        ],
+        "text": "(a) individual regret:",
+        "confidence": 0.7131195332439464
+      },
+      {
+        "bbox": [
+          [
+            2488,
+            2194
+          ],
+          [
+            2541,
+            2194
+          ],
+          [
+            2541,
+            2250
+          ],
+          [
+            2488,
+            2250
+          ]
+        ],
+        "text": "T)",
+        "confidence": 0.9495238912247383
+      },
+      {
+        "bbox": [
+          [
+            2427,
+            2197
+          ],
+          [
+            2445,
+            2197
+          ],
+          [
+            2445,
+            2221
+          ],
+          [
+            2427,
+            2221
+          ]
+        ],
+        "text": "1",
+        "confidence": 0.9967640632964994
+      },
+      {
+        "bbox": [
+          [
+            432,
+            2234
+          ],
+          [
+            1673,
+            2234
+          ],
+          [
+            1673,
+            2310
+          ],
+          [
+            432,
+            2310
+          ]
+        ],
+        "text": "T sequential decision rounds: Decision A;(t) of agent i at",
+        "confidence": 0.6145190009566003
+      },
+      {
+        "bbox": [
+          [
+            3031,
+            2247
+          ],
+          [
+            3863,
+            2247
+          ],
+          [
+            3863,
+            2307
+          ],
+          [
+            3031,
+            2307
+          ]
+        ],
+        "text": "Algorithm performance in Large-scale multi-#gent setting",
+        "confidence": 0.4134574665376261
+      },
+      {
+        "bbox": [
+          [
+            2206,
+            2280
+          ],
+          [
+            2341,
+            2306
+          ],
+          [
+            2326,
+            2367
+          ],
+          [
+            2191,
+            2341
+          ]
+        ],
+        "text": "'(24po",
+        "confidence": 0.10081125891385964
+      },
+      {
+        "bbox": [
+          [
+            2381,
+            2289
+          ],
+          [
+            2444,
+            2303
+          ],
+          [
+            2432,
+            2347
+          ],
+          [
+            2369,
+            2332
+          ]
+        ],
+        "text": "Jop",
+        "confidence": 0.7675400667401705
+      },
+      {
+        "bbox": [
+          [
+            2428,
+            2290
+          ],
+          [
+            2480,
+            2290
+          ],
+          [
+            2480,
+            2349
+          ],
+          [
+            2428,
+            2349
+          ]
+        ],
+        "text": "T)",
+        "confidence": 0.8839281562526554
+      },
+      {
+        "bbox": [
+          [
+            2322,
+            2293
+          ],
+          [
+            2375,
+            2293
+          ],
+          [
+            2375,
+            2343
+          ],
+          [
+            2322,
+            2343
+          ]
+        ],
+        "text": "45",
+        "confidence": 0.43025956892223605
+      },
+      {
+        "bbox": [
+          [
+            1781,
+            2298
+          ],
+          [
+            2059,
+            2298
+          ],
+          [
+            2059,
+            2348
+          ],
+          [
+            1781,
+            2348
+          ]
+        ],
+        "text": "(6) Group regret:",
+        "confidence": 0.7204820151241196
+      },
+      {
+        "bbox": [
+          [
+            2177,
+            2298
+          ],
+          [
+            2210,
+            2298
+          ],
+          [
+            2210,
+            2334
+          ],
+          [
+            2177,
+            2334
+          ]
+        ],
+        "text": "4",
+        "confidence": 0.5883064024886586
+      },
+      {
+        "bbox": [
+          [
+            422,
+            2306
+          ],
+          [
+            670,
+            2306
+          ],
+          [
+            670,
+            2367
+          ],
+          [
+            422,
+            2367
+          ]
+        ],
+        "text": "time slot t",
+        "confidence": 0.784986094601231
+      },
+      {
+        "bbox": [
+          [
+            3298,
+            2338
+          ],
+          [
+            3348,
+            2338
+          ],
+          [
+            3348,
+            2359
+          ],
+          [
+            3298,
+            2359
+          ]
+        ],
+        "text": "el",
+        "confidence": 0.13590299785293924
+      },
+      {
+        "bbox": [
+          [
+            1237,
+            2421
+          ],
+          [
+            1360,
+            2421
+          ],
+          [
+            1360,
+            2512
+          ],
+          [
+            1237,
+            2512
+          ]
+        ],
+        "text": "5-1",
+        "confidence": 0.25090557665293417
+      },
+      {
+        "bbox": [
+          [
+            861,
+            2438
+          ],
+          [
+            1177,
+            2438
+          ],
+          [
+            1177,
+            2511
+          ],
+          [
+            861,
+            2511
+          ]
+        ],
+        "text": "R(T) = Tr\"",
+        "confidence": 0.4803520043969351
+      },
+      {
+        "bbox": [
+          [
+            1353,
+            2441
+          ],
+          [
+            1490,
+            2459
+          ],
+          [
+            1480,
+            2518
+          ],
+          [
+            1343,
+            2500
+          ]
+        ],
+        "text": "Paj(t)",
+        "confidence": 0.15160019110880413
+      },
+      {
+        "bbox": [
+          [
+            413,
+            2442
+          ],
+          [
+            842,
+            2442
+          ],
+          [
+            842,
+            2516
+          ],
+          [
+            413,
+            2516
+          ]
+        ],
+        "text": "Individual Regret:",
+        "confidence": 0.6511500988680682
+      },
+      {
+        "bbox": [
+          [
+            1201,
+            2449
+          ],
+          [
+            1240,
+            2449
+          ],
+          [
+            1240,
+            2482
+          ],
+          [
+            1201,
+            2482
+          ]
+        ],
+        "text": "5",
+        "confidence": 0.11424516817010044
+      },
+      {
+        "bbox": [
+          [
+            1777,
+            2463
+          ],
+          [
+            2347,
+            2463
+          ],
+          [
+            2347,
+            2526
+          ],
+          [
+            1777,
+            2526
+          ]
+        ],
+        "text": "Comparison With Existing Works:",
+        "confidence": 0.9643705755875306
+      },
+      {
+        "bbox": [
+          [
+            2788,
+            2580
+          ],
+          [
+            2894,
+            2580
+          ],
+          [
+            2894,
+            2610
+          ],
+          [
+            2788,
+            2610
+          ]
+        ],
+        "text": "OuFiT",
+        "confidence": 0.0056726985343890516
+      },
+      {
+        "bbox": [
+          [
+            2627,
+            2580
+          ],
+          [
+            2682,
+            2587
+          ],
+          [
+            2677,
+            2615
+          ],
+          [
+            2622,
+            2607
+          ]
+        ],
+        "text": "7s",
+        "confidence": 0.04719498913085988
+      },
+      {
+        "bbox": [
+          [
+            2502,
+            2582
+          ],
+          [
+            2569,
+            2582
+          ],
+          [
+            2569,
+            2620
+          ],
+          [
+            2502,
+            2620
+          ]
+        ],
+        "text": "ar",
+        "confidence": 0.0414646515579522
+      },
+      {
+        "bbox": [
+          [
+            2698,
+            2583
+          ],
+          [
+            2763,
+            2583
+          ],
+          [
+            2763,
+            2610
+          ],
+          [
+            2698,
+            2610
+          ]
+        ],
+        "text": "ead ]a",
+        "confidence": 0.00274902320021105
+      },
+      {
+        "bbox": [
+          [
+            2328,
+            2585
+          ],
+          [
+            2463,
+            2585
+          ],
+          [
+            2463,
+            2623
+          ],
+          [
+            2328,
+            2623
+          ]
+        ],
+        "text": "Wjed",
+        "confidence": 0.004716077353805304
+      },
+      {
+        "bbox": [
+          [
+            2205,
+            2589
+          ],
+          [
+            2278,
+            2589
+          ],
+          [
+            2278,
+            2627
+          ],
+          [
+            2205,
+            2627
+          ]
+        ],
+        "text": "0c",
+        "confidence": 0.053849366563297744
+      },
+      {
+        "bbox": [
+          [
+            830,
+            2593
+          ],
+          [
+            1307,
+            2593
+          ],
+          [
+            1307,
+            2692
+          ],
+          [
+            830,
+            2692
+          ]
+        ],
+        "text": "R(T) = %ji R; (T)",
+        "confidence": 0.16100571055746107
+      },
+      {
+        "bbox": [
+          [
+            396,
+            2618
+          ],
+          [
+            740,
+            2618
+          ],
+          [
+            740,
+            2693
+          ],
+          [
+            396,
+            2693
+          ]
+        ],
+        "text": "Group Regret:",
+        "confidence": 0.9962966398901579
+      },
+      {
+        "bbox": [
+          [
+            2713,
+            2624
+          ],
+          [
+            2899,
+            2624
+          ],
+          [
+            2899,
+            2662
+          ],
+          [
+            2713,
+            2662
+          ]
+        ],
+        "text": "t) Oitliti",
+        "confidence": 0.09029314563754436
+      },
+      {
+        "bbox": [
+          [
+            2670,
+            2631
+          ],
+          [
+            2699,
+            2631
+          ],
+          [
+            2699,
+            2661
+          ],
+          [
+            2670,
+            2661
+          ]
+        ],
+        "text": "4",
+        "confidence": 0.030060919752031623
+      },
+      {
+        "bbox": [
+          [
+            2362,
+            2634
+          ],
+          [
+            2552,
+            2634
+          ],
+          [
+            2552,
+            2667
+          ],
+          [
+            2362,
+            2667
+          ]
+        ],
+        "text": "edor",
+        "confidence": 0.014062653295695782
+      },
+      {
+        "bbox": [
+          [
+            2190,
+            2641
+          ],
+          [
+            2261,
+            2641
+          ],
+          [
+            2261,
+            2674
+          ],
+          [
+            2190,
+            2674
+          ]
+        ],
+        "text": "UL",
+        "confidence": 0.08055018643051445
+      },
+      {
+        "bbox": [
+          [
+            2801,
+            2676
+          ],
+          [
+            2888,
+            2676
+          ],
+          [
+            2888,
+            2706
+          ],
+          [
+            2801,
+            2706
+          ]
+        ],
+        "text": "Okn",
+        "confidence": 0.06643013710106557
+      },
+      {
+        "bbox": [
+          [
+            2519,
+            2682
+          ],
+          [
+            2587,
+            2682
+          ],
+          [
+            2587,
+            2715
+          ],
+          [
+            2519,
+            2715
+          ]
+        ],
+        "text": "Al",
+        "confidence": 0.18510492541219972
+      },
+      {
+        "bbox": [
+          [
+            2686,
+            2682
+          ],
+          [
+            2750,
+            2682
+          ],
+          [
+            2750,
+            2709
+          ],
+          [
+            2686,
+            2709
+          ]
+        ],
+        "text": "Kn",
+        "confidence": 0.1232886363397542
+      },
+      {
+        "bbox": [
+          [
+            2407,
+            2686
+          ],
+          [
+            2475,
+            2686
+          ],
+          [
+            2475,
+            2718
+          ],
+          [
+            2407,
+            2718
+          ]
+        ],
+        "text": "a",
+        "confidence": 0.2554595281078811
+      },
+      {
+        "bbox": [
+          [
+            2192,
+            2688
+          ],
+          [
+            2262,
+            2688
+          ],
+          [
+            2262,
+            2726
+          ],
+          [
+            2192,
+            2726
+          ]
+        ],
+        "text": "Or",
+        "confidence": 0.10700719068939836
+      },
+      {
+        "bbox": [
+          [
+            2362,
+            2692
+          ],
+          [
+            2392,
+            2692
+          ],
+          [
+            2392,
+            2718
+          ],
+          [
+            2362,
+            2718
+          ]
+        ],
+        "text": "a",
+        "confidence": 0.6681061849499805
+      },
+      {
+        "bbox": [
+          [
+            2791,
+            2727
+          ],
+          [
+            2891,
+            2727
+          ],
+          [
+            2891,
+            2754
+          ],
+          [
+            2791,
+            2754
+          ]
+        ],
+        "text": "Otate",
+        "confidence": 0.016944356084531386
+      },
+      {
+        "bbox": [
+          [
+            2689,
+            2730
+          ],
+          [
+            2750,
+            2730
+          ],
+          [
+            2750,
+            2757
+          ],
+          [
+            2689,
+            2757
+          ]
+        ],
+        "text": "LaT",
+        "confidence": 0.005793147849114016
+      },
+      {
+        "bbox": [
+          [
+            2522,
+            2734
+          ],
+          [
+            2584,
+            2734
+          ],
+          [
+            2584,
+            2763
+          ],
+          [
+            2522,
+            2763
+          ]
+        ],
+        "text": "Wc",
+        "confidence": 0.10999295641964897
+      },
+      {
+        "bbox": [
+          [
+            389,
+            2736
+          ],
+          [
+            1657,
+            2736
+          ],
+          [
+            1657,
+            2826
+          ],
+          [
+            389,
+            2826
+          ]
+        ],
+        "text": "Communication Cost: the total number of bits consumed",
+        "confidence": 0.9411057843731061
+      },
+      {
+        "bbox": [
+          [
+            2193,
+            2746
+          ],
+          [
+            2254,
+            2746
+          ],
+          [
+            2254,
+            2773
+          ],
+          [
+            2193,
+            2773
+          ]
+        ],
+        "text": "Our",
+        "confidence": 0.09624443097350664
+      },
+      {
+        "bbox": [
+          [
+            504,
+            2809
+          ],
+          [
+            1539,
+            2809
+          ],
+          [
+            1539,
+            2900
+          ],
+          [
+            504,
+            2900
+          ]
+        ],
+        "text": "communicating all messages among all agents",
+        "confidence": 0.7996946799380461
+      },
+      {
+        "bbox": [
+          [
+            391,
+            2836
+          ],
+          [
+            507,
+            2836
+          ],
+          [
+            507,
+            2885
+          ],
+          [
+            391,
+            2885
+          ]
+        ],
+        "text": "rtttn",
+        "confidence": 0.06471922286807316
+      }
+    ],
+    "avg_confidence": 0.5407992142829807
+  },
+  "summary": "<|begin_of_box|>### 1. Title  \nFederated Multi-armed Bandits with Efficient Bit-Level Communications  \n\n\n### 2. Authors & Affiliations  \n- **Authors**: Haoran Zhang, Yang Xu, Xuchuang Wang, Haoxu Chen, Hao Qiu, Lin Yang, Yang Gao  \n- **Affiliations**:  \n  1. Nanjing University  \n  2. University of Massachusetts Amherst  \n  3. Universit\u00e0 degli Studi di Milano  \n  4. National Key Laboratory for Novel Software Technology  \n\n\n### 3. Main Contribution  \nThe work addresses the **federated multi-armed bandit (FMAB)** problem, focusing on balancing exploration-exploitation in a distributed setting while minimizing **bit-level communication costs**.  \n\n\n### 4. Methods  \nThe core method is the **Epolnc-SE Framework**, which integrates three key components:  \n- **Epoch-based Exploration**: Incremental epoch scheduling where later epochs allocate more time slots for exploration.  \n- **Adaptive Difference Communication**: Quantization and differential communication to maintain constant message size, reducing bit usage.  \n- **Consensus Estimation**: An estimator that aggregates local information from multiple agents to produce a global estimation.  \n\n\n### 5. Results  \n#### Theoretical Results:  \n- **Theorem 1 (Upper Regret Bound)**: For Epolnc-SE, the individual regret is \\( O\\left(\\sum_{\\Delta_i > 0} N^{-1} \\Delta_i^{-1} \\log T\\right) \\), group regret is \\( O\\left(\\sum_{\\Delta_i > 0} \\Delta_i^{-1} \\log T\\right) \\), and communication cost is \\( O\\left(\\sum_{\\Delta_i > 0} \\sqrt{N} \\Delta_i^{-1} \\sqrt{\\log T}\\right) \\).  \n- **Theorem 2 (Lower Regret Bound)**: For any federated bandit algorithm in a connected graph, the individual regret is \\( \\Omega\\left(\\sum_{\\Delta_i > 0} N^{-1} \\Delta_i^{-1} \\log T\\right) \\) and group regret is \\( \\Omega\\left(\\sum_{\\Delta_i > 0} \\Delta_i^{-1} \\log T\\right) \\).  \n\n#### Numerical Results:  \n- **Heterogeneous Setting**: Epolnc-SE outperforms baselines (e.g., Group UCB, Dis-UCB) in individual/group regret and communication cost, especially as reward gaps or arm numbers increase.  \n- **Homogeneous Setting**: Epolnc-SE maintains low regret and communication cost across varying agent numbers.  \n- **Large-Scale Multi-Agent Setting**: Epolnc-SE scales efficiently, with regret and communication cost remaining low even as the number of agents increases.  \n\n\n### 6. Figures/Charts  \nThe poster includes **numerical result charts** in the \"Numerical results\" section:  \n- **Heterogeneous Setting**: 6 subplots (a) Individual regret, (b) Group regret, (c) Communication cost, (d) Vary reward gap, (e) Vary arm number, (f) Vary agent number.  \n- **Homogeneous Setting**: 3 subplots (a) Individual regret, (b) Group regret, (c) Communication cost.  \n- **Large-Scale Multi-Agent Setting**: 3 subplots (a) Individual regret, (b) Group regret, (c) Communication cost.  \n- **Comparison With Existing Works**: A table comparing Epolnc-SE with baselines (e.g., Group UCB, Dis-UCB) in terms of individual regret, group regret, and communication cost.  \n\n\n### 7. Conclusions  \n- The **Epolnc-SE framework** effectively solves the federated multi-armed bandit problem with efficient bit-level communications.  \n- The framework achieves **optimal (up to logarithmic factors) individual and group regret bounds** while minimizing communication cost.  \n- **Numerical results** confirm that Epolnc-SE outperforms existing federated bandit algorithms in terms of regret and communication efficiency, especially in heterogeneous and large-scale settings.<|end_of_box|>",
+  "model_info": "/home/original_models/GLM-4.6V-FP8",
+  "stage": "complete"
+}

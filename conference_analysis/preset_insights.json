@@ -1,0 +1,568 @@
+{
+  "model reasoning, coding": {
+    "clusters": [
+      0,
+      2
+    ],
+    "image_count": 55,
+    "sample_summaries": [
+      {
+        "title": "KernelBench Enables Models to Receive and Leverage Feedback",
+        "contribution": "KernelBench is a framework that enables models (e.g., LLMs) to **receive and leverage feedback** to improve generated kernels. The feedback includes: - NVCC compiler error messages (compilation feedba..."
+      },
+      {
+        "title": "Significant Improvements with Execution and GPU Profiler Feedback",
+        "contribution": "The presentation demonstrates that incorporating **execution results** and **GPU profiler feedback** into iterative refinement leads to significant improvements in performance (measured by *Fast\u2081 Scor..."
+      },
+      {
+        "title": "Weaver: A Weak-to-Strong Approach to Verification",
+        "contribution": "Proposes **Weaver**, a weak-to-strong approach to verification. The goal is to shrink the *generation-verification gap* using weak verifiers...."
+      }
+    ],
+    "involved_temporal_groups": [
+      {
+        "group_id": 1,
+        "start_time": "2025-12-02T15:10:47",
+        "count": 7,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 4,
+        "start_time": "2025-12-03T11:33:37",
+        "count": 14,
+        "total_in_group": 34
+      },
+      {
+        "group_id": 6,
+        "start_time": "2025-12-04T08:57:23",
+        "count": 2,
+        "total_in_group": 3
+      },
+      {
+        "group_id": 7,
+        "start_time": "2025-12-04T10:36:11",
+        "count": 4,
+        "total_in_group": 11
+      },
+      {
+        "group_id": 8,
+        "start_time": "2025-12-04T13:38:01",
+        "count": 1,
+        "total_in_group": 2
+      },
+      {
+        "group_id": 10,
+        "start_time": "2025-12-04T16:03:38",
+        "count": 7,
+        "total_in_group": 30
+      },
+      {
+        "group_id": 11,
+        "start_time": "2025-12-05T10:11:14",
+        "count": 4,
+        "total_in_group": 9
+      },
+      {
+        "group_id": 12,
+        "start_time": "2025-12-05T11:30:23",
+        "count": 3,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 14,
+        "start_time": "2025-12-05T17:23:14",
+        "count": 6,
+        "total_in_group": 13
+      },
+      {
+        "group_id": 15,
+        "start_time": "2025-12-06T10:07:32",
+        "count": 3,
+        "total_in_group": 22
+      },
+      {
+        "group_id": 16,
+        "start_time": "2025-12-06T14:20:49",
+        "count": 1,
+        "total_in_group": 7
+      },
+      {
+        "group_id": 17,
+        "start_time": "2025-12-06T15:29:27",
+        "count": 3,
+        "total_in_group": 12
+      }
+    ],
+    "cluster_terms": {
+      "0": [
+        "reasoning",
+        "rl",
+        "model",
+        "reinforcement",
+        "training",
+        "llms",
+        "efficiency",
+        "rlvr",
+        "local",
+        "models"
+      ],
+      "2": [
+        "code",
+        "feedback",
+        "generation",
+        "execution",
+        "llms",
+        "verification",
+        "gap",
+        "benchmark",
+        "level",
+        "addresses"
+      ]
+    }
+  },
+  "agentic models, coding": {
+    "clusters": [
+      1
+    ],
+    "image_count": 9,
+    "sample_summaries": [
+      {
+        "title": "**G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems**",
+        "contribution": "G-Memory is a **graph-based agentic memory mechanism** for LLM-based multi-agent systems (MAS). It addresses the lack of a unified memory system for MAS, which causes high token costs and difficulty i..."
+      },
+      {
+        "title": "*Merging on the Fly Without Retraining: A Sequential Approach to Scalable Continual Model Merging*",
+        "contribution": "Addresses the limitation of **conventional model merging**, which requires all models to be available *simultaneously*\u2014leading to high memory usage and poor scalability for sequential model availabili..."
+      },
+      {
+        "title": "CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension",
+        "contribution": "Addresses the challenge of LLMs struggling with overwhelming information in long-form documents. Proposes **CAM** (Constructivist Agentic Memory), a memory system that rethinks agentic memory through ..."
+      }
+    ],
+    "involved_temporal_groups": [
+      {
+        "group_id": 4,
+        "start_time": "2025-12-03T11:33:37",
+        "count": 2,
+        "total_in_group": 34
+      },
+      {
+        "group_id": 7,
+        "start_time": "2025-12-04T10:36:11",
+        "count": 1,
+        "total_in_group": 11
+      },
+      {
+        "group_id": 10,
+        "start_time": "2025-12-04T16:03:38",
+        "count": 3,
+        "total_in_group": 30
+      },
+      {
+        "group_id": 15,
+        "start_time": "2025-12-06T10:07:32",
+        "count": 3,
+        "total_in_group": 22
+      }
+    ],
+    "cluster_terms": {
+      "1": [
+        "memory",
+        "term",
+        "long",
+        "systems",
+        "challenges",
+        "agents",
+        "agentic",
+        "based",
+        "scalability",
+        "llm"
+      ]
+    }
+  },
+  "high performance model inference": {
+    "clusters": [
+      3
+    ],
+    "image_count": 22,
+    "sample_summaries": [
+      {
+        "title": "*One Filters All: A Generalist Filter For State Estimation*",
+        "contribution": "Addresses the limitation of conventional learning-based filters, which require retraining for different systems. Proposes **LLM-Filter**, a generalist filter leveraging large language models (LLMs) to..."
+      },
+      {
+        "title": "*Juries, Not Judges! Industry-Scale Evaluation of Trustworthy AI via Dynamic LLM Panels*",
+        "contribution": "The presentation introduces a framework for **industry-scale evaluation of trustworthy AI** using *dynamic LLM panels* (referred to as \"juries\"). The core idea is to replace single LLMs (\"judges\") wit..."
+      },
+      {
+        "title": "*The Art of Checking: Are We There Yet?*",
+        "contribution": "The slide presents a **comparative analysis of methods for evaluating Large Language Model (LLM) outputs**. It highlights trade-offs between human, algorithmic, and LLM-based evaluation approaches...."
+      }
+    ],
+    "involved_temporal_groups": [
+      {
+        "group_id": 4,
+        "start_time": "2025-12-03T11:33:37",
+        "count": 1,
+        "total_in_group": 34
+      },
+      {
+        "group_id": 5,
+        "start_time": "2025-12-03T16:19:48",
+        "count": 5,
+        "total_in_group": 16
+      },
+      {
+        "group_id": 10,
+        "start_time": "2025-12-04T16:03:38",
+        "count": 1,
+        "total_in_group": 30
+      },
+      {
+        "group_id": 12,
+        "start_time": "2025-12-05T11:30:23",
+        "count": 2,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 14,
+        "start_time": "2025-12-05T17:23:14",
+        "count": 1,
+        "total_in_group": 13
+      },
+      {
+        "group_id": 15,
+        "start_time": "2025-12-06T10:07:32",
+        "count": 10,
+        "total_in_group": 22
+      },
+      {
+        "group_id": 16,
+        "start_time": "2025-12-06T14:20:49",
+        "count": 1,
+        "total_in_group": 7
+      },
+      {
+        "group_id": 17,
+        "start_time": "2025-12-06T15:29:27",
+        "count": 1,
+        "total_in_group": 12
+      }
+    ],
+    "cluster_terms": {
+      "3": [
+        "llm",
+        "latency",
+        "serving",
+        "overhead",
+        "evaluation",
+        "parallelism",
+        "agents",
+        "model",
+        "os",
+        "llms"
+      ]
+    }
+  },
+  "high performance frameworks/ distributed AI frameworks": {
+    "clusters": [
+      4,
+      5
+    ],
+    "image_count": 59,
+    "sample_summaries": [
+      {
+        "title": "Weaver Reduces Gap between Model Classes: 8B and 70B, 70B and Frontier Models",
+        "contribution": "The presentation introduces **Weaver**, a technique designed to narrow the performance gap between: - Smaller models (8B) and larger models (70B). - Large models (70B) and frontier models (e.g., o3-mi..."
+      },
+      {
+        "title": "*Our Proposal - PeerBench: [Likely \"Live\" or similar] Benchmarking Platform*",
+        "contribution": "The presentation proposes **PeerBench**, a benchmarking platform (likely for evaluating peer-related systems or processes)...."
+      },
+      {
+        "title": "SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning",
+        "contribution": "A framework (**SiriuS**) for learning effective multi-agent behaviors from *outcome rewards* (not intermediate steps). It mines successful multi-agent trajectories across tasks and augments failed att..."
+      }
+    ],
+    "involved_temporal_groups": [
+      {
+        "group_id": 1,
+        "start_time": "2025-12-02T15:10:47",
+        "count": 1,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 4,
+        "start_time": "2025-12-03T11:33:37",
+        "count": 12,
+        "total_in_group": 34
+      },
+      {
+        "group_id": 5,
+        "start_time": "2025-12-03T16:19:48",
+        "count": 2,
+        "total_in_group": 16
+      },
+      {
+        "group_id": 6,
+        "start_time": "2025-12-04T08:57:23",
+        "count": 1,
+        "total_in_group": 3
+      },
+      {
+        "group_id": 7,
+        "start_time": "2025-12-04T10:36:11",
+        "count": 6,
+        "total_in_group": 11
+      },
+      {
+        "group_id": 10,
+        "start_time": "2025-12-04T16:03:38",
+        "count": 11,
+        "total_in_group": 30
+      },
+      {
+        "group_id": 11,
+        "start_time": "2025-12-05T10:11:14",
+        "count": 3,
+        "total_in_group": 9
+      },
+      {
+        "group_id": 12,
+        "start_time": "2025-12-05T11:30:23",
+        "count": 1,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 13,
+        "start_time": "2025-12-05T15:57:51",
+        "count": 2,
+        "total_in_group": 5
+      },
+      {
+        "group_id": 14,
+        "start_time": "2025-12-05T17:23:14",
+        "count": 4,
+        "total_in_group": 13
+      },
+      {
+        "group_id": 15,
+        "start_time": "2025-12-06T10:07:32",
+        "count": 5,
+        "total_in_group": 22
+      },
+      {
+        "group_id": 16,
+        "start_time": "2025-12-06T14:20:49",
+        "count": 4,
+        "total_in_group": 7
+      },
+      {
+        "group_id": 17,
+        "start_time": "2025-12-06T15:29:27",
+        "count": 7,
+        "total_in_group": 12
+      }
+    ],
+    "cluster_terms": {
+      "4": [
+        "data",
+        "scaling",
+        "scale",
+        "generalization",
+        "coding",
+        "rl",
+        "learning",
+        "model",
+        "key",
+        "theoretical"
+      ],
+      "5": [
+        "multi",
+        "tasks",
+        "agent",
+        "llms",
+        "framework",
+        "learning",
+        "performance",
+        "models",
+        "slide",
+        "methods"
+      ]
+    }
+  },
+  "model trustworthiness, safety": {
+    "clusters": [
+      6
+    ],
+    "image_count": 15,
+    "sample_summaries": [
+      {
+        "title": "Checking?!",
+        "contribution": "The slide presents a **framework for evaluating Large Language Model (LLM) outputs** in knowledge-intensive tasks (e.g., macroeconomic analysis). The framework addresses the need to ensure output qual..."
+      },
+      {
+        "title": "Jury-on-Demand Training: The Model Space",
+        "contribution": "The presentation introduces a framework for \"Jury-on-Demand Training\" that addresses the problem of **no single \"best\" judge** for evaluating LLMs. Reliability of judges varies by metric (e.g., reason..."
+      },
+      {
+        "title": "Jury-on-Demand Inference: Reliability-Weighted Scoring",
+        "contribution": "The presentation introduces a **Jury-on-Demand inference method** that addresses the problem of varying judge confidence. Instead of treating all judges equally, their contributions to the final score..."
+      }
+    ],
+    "involved_temporal_groups": [
+      {
+        "group_id": 5,
+        "start_time": "2025-12-03T16:19:48",
+        "count": 8,
+        "total_in_group": 16
+      },
+      {
+        "group_id": 9,
+        "start_time": "2025-12-04T15:12:46",
+        "count": 3,
+        "total_in_group": 3
+      },
+      {
+        "group_id": 10,
+        "start_time": "2025-12-04T16:03:38",
+        "count": 3,
+        "total_in_group": 30
+      },
+      {
+        "group_id": 15,
+        "start_time": "2025-12-06T10:07:32",
+        "count": 1,
+        "total_in_group": 22
+      }
+    ],
+    "cluster_terms": {
+      "6": [
+        "jury",
+        "rag",
+        "demand",
+        "ai",
+        "evaluation",
+        "slide",
+        "supervised",
+        "framework",
+        "process",
+        "methods"
+      ]
+    }
+  },
+  "miscellaneous": {
+    "clusters": [
+      7
+    ],
+    "image_count": 39,
+    "sample_summaries": [
+      {
+        "title": "Connecting simple averaging, Fisher merging, and RegMean",
+        "contribution": "The slide presents a unified framework connecting three model merging techniques\u2014simple averaging, Fisher merging, and RegMean. It explores how these methods differ in **parameter weighting** (upweigh..."
+      },
+      {
+        "title": "*Task vectors provide an alternative way of merging...*",
+        "contribution": "The slide introduces **task vectors** as a novel, arithmetic-based method for merging model updates. This approach enables flexible operations like forgetting, multi-task learning, and task analogies...."
+      },
+      {
+        "title": "Missing (slide does not display a title).",
+        "contribution": "The slide explains that **task vector merging** (a technique for combining fine-tuned model parameters) is mathematically equivalent to **weighted averaging** of the fine-tuned model parameters...."
+      }
+    ],
+    "involved_temporal_groups": [
+      {
+        "group_id": 0,
+        "start_time": "2025-12-02T10:17:34",
+        "count": 7,
+        "total_in_group": 7
+      },
+      {
+        "group_id": 2,
+        "start_time": "2025-12-02T16:11:07",
+        "count": 1,
+        "total_in_group": 1
+      },
+      {
+        "group_id": 3,
+        "start_time": "2025-12-03T10:32:05",
+        "count": 8,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 4,
+        "start_time": "2025-12-03T11:33:37",
+        "count": 5,
+        "total_in_group": 34
+      },
+      {
+        "group_id": 5,
+        "start_time": "2025-12-03T16:19:48",
+        "count": 1,
+        "total_in_group": 16
+      },
+      {
+        "group_id": 8,
+        "start_time": "2025-12-04T13:38:01",
+        "count": 1,
+        "total_in_group": 2
+      },
+      {
+        "group_id": 10,
+        "start_time": "2025-12-04T16:03:38",
+        "count": 5,
+        "total_in_group": 30
+      },
+      {
+        "group_id": 11,
+        "start_time": "2025-12-05T10:11:14",
+        "count": 2,
+        "total_in_group": 9
+      },
+      {
+        "group_id": 12,
+        "start_time": "2025-12-05T11:30:23",
+        "count": 2,
+        "total_in_group": 8
+      },
+      {
+        "group_id": 13,
+        "start_time": "2025-12-05T15:57:51",
+        "count": 3,
+        "total_in_group": 5
+      },
+      {
+        "group_id": 14,
+        "start_time": "2025-12-05T17:23:14",
+        "count": 2,
+        "total_in_group": 13
+      },
+      {
+        "group_id": 16,
+        "start_time": "2025-12-06T14:20:49",
+        "count": 1,
+        "total_in_group": 7
+      },
+      {
+        "group_id": 17,
+        "start_time": "2025-12-06T15:29:27",
+        "count": 1,
+        "total_in_group": 12
+      }
+    ],
+    "cluster_terms": {
+      "7": [
+        "model",
+        "training",
+        "fine",
+        "task",
+        "merging",
+        "learning",
+        "tuning",
+        "parameters",
+        "slide",
+        "regret"
+      ]
+    }
+  }
+}

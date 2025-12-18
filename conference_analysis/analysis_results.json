@@ -1,0 +1,1307 @@
+{
+  "top_terms": [
+    {
+      "term": "reasoning",
+      "score": 13.356823218376958
+    },
+    {
+      "term": "model",
+      "score": 12.148959649873115
+    },
+    {
+      "term": "llms",
+      "score": 11.234824107822945
+    },
+    {
+      "term": "llm",
+      "score": 10.945319291445168
+    },
+    {
+      "term": "learning",
+      "score": 10.166279785534979
+    },
+    {
+      "term": "models",
+      "score": 9.981815376665597
+    },
+    {
+      "term": "performance",
+      "score": 9.432194600584932
+    },
+    {
+      "term": "data",
+      "score": 9.17423144818821
+    },
+    {
+      "term": "framework",
+      "score": 9.012557842415688
+    },
+    {
+      "term": "tasks",
+      "score": 8.755242104733425
+    },
+    {
+      "term": "training",
+      "score": 8.448895218636002
+    },
+    {
+      "term": "slide",
+      "score": 8.201301022435219
+    },
+    {
+      "term": "rl",
+      "score": 8.102180022999523
+    },
+    {
+      "term": "key",
+      "score": 8.076840654327258
+    },
+    {
+      "term": "method",
+      "score": 7.689233001378939
+    },
+    {
+      "term": "end_of_box",
+      "score": 7.41064410532922
+    },
+    {
+      "term": "addresses",
+      "score": 7.307480361639281
+    },
+    {
+      "term": "memory",
+      "score": 7.200544792040014
+    },
+    {
+      "term": "multi",
+      "score": 7.182564169135043
+    },
+    {
+      "term": "code",
+      "score": 7.159686619683372
+    }
+  ],
+  "clusters": {
+    "0": [
+      "reasoning",
+      "rl",
+      "model",
+      "reinforcement",
+      "training",
+      "llms",
+      "efficiency",
+      "rlvr",
+      "local",
+      "models"
+    ],
+    "1": [
+      "memory",
+      "term",
+      "long",
+      "systems",
+      "challenges",
+      "agents",
+      "agentic",
+      "based",
+      "scalability",
+      "llm"
+    ],
+    "2": [
+      "code",
+      "feedback",
+      "generation",
+      "execution",
+      "llms",
+      "verification",
+      "gap",
+      "benchmark",
+      "level",
+      "addresses"
+    ],
+    "3": [
+      "llm",
+      "latency",
+      "serving",
+      "overhead",
+      "evaluation",
+      "parallelism",
+      "agents",
+      "model",
+      "os",
+      "llms"
+    ],
+    "4": [
+      "data",
+      "scaling",
+      "scale",
+      "generalization",
+      "coding",
+      "rl",
+      "learning",
+      "model",
+      "key",
+      "theoretical"
+    ],
+    "5": [
+      "multi",
+      "tasks",
+      "agent",
+      "llms",
+      "framework",
+      "learning",
+      "performance",
+      "models",
+      "slide",
+      "methods"
+    ],
+    "6": [
+      "jury",
+      "rag",
+      "demand",
+      "ai",
+      "evaluation",
+      "slide",
+      "supervised",
+      "framework",
+      "process",
+      "methods"
+    ],
+    "7": [
+      "model",
+      "training",
+      "fine",
+      "task",
+      "merging",
+      "learning",
+      "tuning",
+      "parameters",
+      "slide",
+      "regret"
+    ]
+  },
+  "cluster_assignments": [
+    {
+      "image_path": "source_images/IMG20251202101734.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202101804.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202101916.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202102104.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202102221.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202102443.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202102800.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251202151047.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251202151237.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251202151339.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251202151541.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251202151908.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251202152400.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251202152544.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251202152621.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251202161107.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203103205.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203103531.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203104319.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203104409.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203104452.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203104544.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203104637.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203104834.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203113337.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203113935.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251203114047.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203114110.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203114318.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251203114400.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203114401.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203114831.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203114922.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203115156.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251203115419.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203115643.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203115855.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203115945.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203120221.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203120646.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203121057.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251203121221.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251203121507.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203121604.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203121802.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251203121833.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203122115.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251203122328.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251203122634.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203122714.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203122854.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203122917.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203123004.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203123106.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203123148.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203123309.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251203123422.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251203123737.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251203161948.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251203162450.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251203163319.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251203163615.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251203164050.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203164401.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251203165030.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251203165247.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251203165332.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251203165910.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203170248.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203170547.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203170952.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203171027.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203171351.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251203171516.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204085723.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251204090340.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204090432.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204103611.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251204110138.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251204110616.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251204110945.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204111414.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251204111617.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204111820.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204112351.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204112523.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251204112742.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251204112908.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204133801.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204134517.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251204151246.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204151421.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204151422.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204160338.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204163209.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204164144.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204164211.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204164502.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251204164557.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251204164558.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251204164703.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251204164848.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251204164937.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204164937_01.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204165239.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204165453.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251204165809.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204170017.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204170237.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204170444.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251204170811.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251204170907.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204171018.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251204171224.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251204171225.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251204171340.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251204171522.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251204171753.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251204171827.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204173122.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251204173146.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204173148.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251204173152.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205101114.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205101310.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205102048.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205102541.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205103500.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205104746.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205105234.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205105358.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205105714.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205113023.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251205113219.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251205113423.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205114302.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251205114545.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205115131.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205115200.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205115313.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205155751.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251205160608.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205161109.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205161157.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251205161315.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205172314.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205172429.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205172723.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251205172910.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251205173028.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251205173134.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251205173459.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205173735.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205174022.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251205174132.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205174655.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251205174826.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251205175126.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251206100732.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251206103358.jpg",
+      "cluster": 6
+    },
+    {
+      "image_path": "source_images/IMG20251206104054.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206104324.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206104341.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206104829.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206105142.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206105222.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206105318.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251206105728.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206110142.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251206111709.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206111751.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206111753.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251206111848.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206111910.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251206112006.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206112033.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206112107.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206112115.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206112128.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251206112218.jpg",
+      "cluster": 1
+    },
+    {
+      "image_path": "source_images/IMG20251206142049.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251206142159.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206142245.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251206142434.jpg",
+      "cluster": 3
+    },
+    {
+      "image_path": "source_images/IMG20251206142704.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206143038.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251206144630.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206152927.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206152939.jpg",
+      "cluster": 7
+    },
+    {
+      "image_path": "source_images/IMG20251206153024.jpg",
+      "cluster": 2
+    },
+    {
+      "image_path": "source_images/IMG20251206154414.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206155237.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251206155425.jpg",
+      "cluster": 4
+    },
+    {
+      "image_path": "source_images/IMG20251206155903.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206160657.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206161227.jpg",
+      "cluster": 5
+    },
+    {
+      "image_path": "source_images/IMG20251206164120.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251206164135.jpg",
+      "cluster": 0
+    },
+    {
+      "image_path": "source_images/IMG20251206164406.jpg",
+      "cluster": 3
+    }
+  ],
+  "temporal_groups": [
+    {
+      "group_id": 0,
+      "count": 7,
+      "image_paths": [
+        "source_images/IMG20251202101734.jpg",
+        "source_images/IMG20251202101804.jpg",
+        "source_images/IMG20251202101916.jpg",
+        "source_images/IMG20251202102104.jpg",
+        "source_images/IMG20251202102221.jpg",
+        "source_images/IMG20251202102443.jpg",
+        "source_images/IMG20251202102800.jpg"
+      ],
+      "start_time": "2025-12-02T10:17:34"
+    },
+    {
+      "group_id": 1,
+      "count": 8,
+      "image_paths": [
+        "source_images/IMG20251202151047.jpg",
+        "source_images/IMG20251202151237.jpg",
+        "source_images/IMG20251202151339.jpg",
+        "source_images/IMG20251202151541.jpg",
+        "source_images/IMG20251202151908.jpg",
+        "source_images/IMG20251202152400.jpg",
+        "source_images/IMG20251202152544.jpg",
+        "source_images/IMG20251202152621.jpg"
+      ],
+      "start_time": "2025-12-02T15:10:47"
+    },
+    {
+      "group_id": 2,
+      "count": 1,
+      "image_paths": [
+        "source_images/IMG20251202161107.jpg"
+      ],
+      "start_time": "2025-12-02T16:11:07"
+    },
+    {
+      "group_id": 3,
+      "count": 8,
+      "image_paths": [
+        "source_images/IMG20251203103205.jpg",
+        "source_images/IMG20251203103531.jpg",
+        "source_images/IMG20251203104319.jpg",
+        "source_images/IMG20251203104409.jpg",
+        "source_images/IMG20251203104452.jpg",
+        "source_images/IMG20251203104544.jpg",
+        "source_images/IMG20251203104637.jpg",
+        "source_images/IMG20251203104834.jpg"
+      ],
+      "start_time": "2025-12-03T10:32:05"
+    },
+    {
+      "group_id": 4,
+      "count": 34,
+      "image_paths": [
+        "source_images/IMG20251203113337.jpg",
+        "source_images/IMG20251203113935.jpg",
+        "source_images/IMG20251203114047.jpg",
+        "source_images/IMG20251203114110.jpg",
+        "source_images/IMG20251203114318.jpg",
+        "source_images/IMG20251203114400.jpg",
+        "source_images/IMG20251203114401.jpg",
+        "source_images/IMG20251203114831.jpg",
+        "source_images/IMG20251203114922.jpg",
+        "source_images/IMG20251203115156.jpg",
+        "source_images/IMG20251203115419.jpg",
+        "source_images/IMG20251203115643.jpg",
+        "source_images/IMG20251203115855.jpg",
+        "source_images/IMG20251203115945.jpg",
+        "source_images/IMG20251203120221.jpg",
+        "source_images/IMG20251203120646.jpg",
+        "source_images/IMG20251203121057.jpg",
+        "source_images/IMG20251203121221.jpg",
+        "source_images/IMG20251203121507.jpg",
+        "source_images/IMG20251203121604.jpg",
+        "source_images/IMG20251203121802.jpg",
+        "source_images/IMG20251203121833.jpg",
+        "source_images/IMG20251203122115.jpg",
+        "source_images/IMG20251203122328.jpg",
+        "source_images/IMG20251203122634.jpg",
+        "source_images/IMG20251203122714.jpg",
+        "source_images/IMG20251203122854.jpg",
+        "source_images/IMG20251203122917.jpg",
+        "source_images/IMG20251203123004.jpg",
+        "source_images/IMG20251203123106.jpg",
+        "source_images/IMG20251203123148.jpg",
+        "source_images/IMG20251203123309.jpg",
+        "source_images/IMG20251203123422.jpg",
+        "source_images/IMG20251203123737.jpg"
+      ],
+      "start_time": "2025-12-03T11:33:37"
+    },
+    {
+      "group_id": 5,
+      "count": 16,
+      "image_paths": [
+        "source_images/IMG20251203161948.jpg",
+        "source_images/IMG20251203162450.jpg",
+        "source_images/IMG20251203163319.jpg",
+        "source_images/IMG20251203163615.jpg",
+        "source_images/IMG20251203164050.jpg",
+        "source_images/IMG20251203164401.jpg",
+        "source_images/IMG20251203165030.jpg",
+        "source_images/IMG20251203165247.jpg",
+        "source_images/IMG20251203165332.jpg",
+        "source_images/IMG20251203165910.jpg",
+        "source_images/IMG20251203170248.jpg",
+        "source_images/IMG20251203170547.jpg",
+        "source_images/IMG20251203170952.jpg",
+        "source_images/IMG20251203171027.jpg",
+        "source_images/IMG20251203171351.jpg",
+        "source_images/IMG20251203171516.jpg"
+      ],
+      "start_time": "2025-12-03T16:19:48"
+    },
+    {
+      "group_id": 6,
+      "count": 3,
+      "image_paths": [
+        "source_images/IMG20251204085723.jpg",
+        "source_images/IMG20251204090340.jpg",
+        "source_images/IMG20251204090432.jpg"
+      ],
+      "start_time": "2025-12-04T08:57:23"
+    },
+    {
+      "group_id": 7,
+      "count": 11,
+      "image_paths": [
+        "source_images/IMG20251204103611.jpg",
+        "source_images/IMG20251204110138.jpg",
+        "source_images/IMG20251204110616.jpg",
+        "source_images/IMG20251204110945.jpg",
+        "source_images/IMG20251204111414.jpg",
+        "source_images/IMG20251204111617.jpg",
+        "source_images/IMG20251204111820.jpg",
+        "source_images/IMG20251204112351.jpg",
+        "source_images/IMG20251204112523.jpg",
+        "source_images/IMG20251204112742.jpg",
+        "source_images/IMG20251204112908.jpg"
+      ],
+      "start_time": "2025-12-04T10:36:11"
+    },
+    {
+      "group_id": 8,
+      "count": 2,
+      "image_paths": [
+        "source_images/IMG20251204133801.jpg",
+        "source_images/IMG20251204134517.jpg"
+      ],
+      "start_time": "2025-12-04T13:38:01"
+    },
+    {
+      "group_id": 9,
+      "count": 3,
+      "image_paths": [
+        "source_images/IMG20251204151246.jpg",
+        "source_images/IMG20251204151421.jpg",
+        "source_images/IMG20251204151422.jpg"
+      ],
+      "start_time": "2025-12-04T15:12:46"
+    },
+    {
+      "group_id": 10,
+      "count": 30,
+      "image_paths": [
+        "source_images/IMG20251204160338.jpg",
+        "source_images/IMG20251204163209.jpg",
+        "source_images/IMG20251204164144.jpg",
+        "source_images/IMG20251204164211.jpg",
+        "source_images/IMG20251204164502.jpg",
+        "source_images/IMG20251204164557.jpg",
+        "source_images/IMG20251204164558.jpg",
+        "source_images/IMG20251204164703.jpg",
+        "source_images/IMG20251204164848.jpg",
+        "source_images/IMG20251204164937.jpg",
+        "source_images/IMG20251204164937_01.jpg",
+        "source_images/IMG20251204165239.jpg",
+        "source_images/IMG20251204165453.jpg",
+        "source_images/IMG20251204165809.jpg",
+        "source_images/IMG20251204170017.jpg",
+        "source_images/IMG20251204170237.jpg",
+        "source_images/IMG20251204170444.jpg",
+        "source_images/IMG20251204170811.jpg",
+        "source_images/IMG20251204170907.jpg",
+        "source_images/IMG20251204171018.jpg",
+        "source_images/IMG20251204171224.jpg",
+        "source_images/IMG20251204171225.jpg",
+        "source_images/IMG20251204171340.jpg",
+        "source_images/IMG20251204171522.jpg",
+        "source_images/IMG20251204171753.jpg",
+        "source_images/IMG20251204171827.jpg",
+        "source_images/IMG20251204173122.jpg",
+        "source_images/IMG20251204173146.jpg",
+        "source_images/IMG20251204173148.jpg",
+        "source_images/IMG20251204173152.jpg"
+      ],
+      "start_time": "2025-12-04T16:03:38"
+    },
+    {
+      "group_id": 11,
+      "count": 9,
+      "image_paths": [
+        "source_images/IMG20251205101114.jpg",
+        "source_images/IMG20251205101310.jpg",
+        "source_images/IMG20251205102048.jpg",
+        "source_images/IMG20251205102541.jpg",
+        "source_images/IMG20251205103500.jpg",
+        "source_images/IMG20251205104746.jpg",
+        "source_images/IMG20251205105234.jpg",
+        "source_images/IMG20251205105358.jpg",
+        "source_images/IMG20251205105714.jpg"
+      ],
+      "start_time": "2025-12-05T10:11:14"
+    },
+    {
+      "group_id": 12,
+      "count": 8,
+      "image_paths": [
+        "source_images/IMG20251205113023.jpg",
+        "source_images/IMG20251205113219.jpg",
+        "source_images/IMG20251205113423.jpg",
+        "source_images/IMG20251205114302.jpg",
+        "source_images/IMG20251205114545.jpg",
+        "source_images/IMG20251205115131.jpg",
+        "source_images/IMG20251205115200.jpg",
+        "source_images/IMG20251205115313.jpg"
+      ],
+      "start_time": "2025-12-05T11:30:23"
+    },
+    {
+      "group_id": 13,
+      "count": 5,
+      "image_paths": [
+        "source_images/IMG20251205155751.jpg",
+        "source_images/IMG20251205160608.jpg",
+        "source_images/IMG20251205161109.jpg",
+        "source_images/IMG20251205161157.jpg",
+        "source_images/IMG20251205161315.jpg"
+      ],
+      "start_time": "2025-12-05T15:57:51"
+    },
+    {
+      "group_id": 14,
+      "count": 13,
+      "image_paths": [
+        "source_images/IMG20251205172314.jpg",
+        "source_images/IMG20251205172429.jpg",
+        "source_images/IMG20251205172723.jpg",
+        "source_images/IMG20251205172910.jpg",
+        "source_images/IMG20251205173028.jpg",
+        "source_images/IMG20251205173134.jpg",
+        "source_images/IMG20251205173459.jpg",
+        "source_images/IMG20251205173735.jpg",
+        "source_images/IMG20251205174022.jpg",
+        "source_images/IMG20251205174132.jpg",
+        "source_images/IMG20251205174655.jpg",
+        "source_images/IMG20251205174826.jpg",
+        "source_images/IMG20251205175126.jpg"
+      ],
+      "start_time": "2025-12-05T17:23:14"
+    },
+    {
+      "group_id": 15,
+      "count": 22,
+      "image_paths": [
+        "source_images/IMG20251206100732.jpg",
+        "source_images/IMG20251206103358.jpg",
+        "source_images/IMG20251206104054.jpg",
+        "source_images/IMG20251206104324.jpg",
+        "source_images/IMG20251206104341.jpg",
+        "source_images/IMG20251206104829.jpg",
+        "source_images/IMG20251206105142.jpg",
+        "source_images/IMG20251206105222.jpg",
+        "source_images/IMG20251206105318.jpg",
+        "source_images/IMG20251206105728.jpg",
+        "source_images/IMG20251206110142.jpg",
+        "source_images/IMG20251206111709.jpg",
+        "source_images/IMG20251206111751.jpg",
+        "source_images/IMG20251206111753.jpg",
+        "source_images/IMG20251206111848.jpg",
+        "source_images/IMG20251206111910.jpg",
+        "source_images/IMG20251206112006.jpg",
+        "source_images/IMG20251206112033.jpg",
+        "source_images/IMG20251206112107.jpg",
+        "source_images/IMG20251206112115.jpg",
+        "source_images/IMG20251206112128.jpg",
+        "source_images/IMG20251206112218.jpg"
+      ],
+      "start_time": "2025-12-06T10:07:32"
+    },
+    {
+      "group_id": 16,
+      "count": 7,
+      "image_paths": [
+        "source_images/IMG20251206142049.jpg",
+        "source_images/IMG20251206142159.jpg",
+        "source_images/IMG20251206142245.jpg",
+        "source_images/IMG20251206142434.jpg",
+        "source_images/IMG20251206142704.jpg",
+        "source_images/IMG20251206143038.jpg",
+        "source_images/IMG20251206144630.jpg"
+      ],
+      "start_time": "2025-12-06T14:20:49"
+    },
+    {
+      "group_id": 17,
+      "count": 12,
+      "image_paths": [
+        "source_images/IMG20251206152927.jpg",
+        "source_images/IMG20251206152939.jpg",
+        "source_images/IMG20251206153024.jpg",
+        "source_images/IMG20251206154414.jpg",
+        "source_images/IMG20251206155237.jpg",
+        "source_images/IMG20251206155425.jpg",
+        "source_images/IMG20251206155903.jpg",
+        "source_images/IMG20251206160657.jpg",
+        "source_images/IMG20251206161227.jpg",
+        "source_images/IMG20251206164120.jpg",
+        "source_images/IMG20251206164135.jpg",
+        "source_images/IMG20251206164406.jpg"
+      ],
+      "start_time": "2025-12-06T15:29:27"
+    }
+  ]
+}
